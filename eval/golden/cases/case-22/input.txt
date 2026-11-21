@@ -1,0 +1,25 @@
+F A C T U R A        Nr. FCB 0178
+Data emiter11: 23/10/2026
+
+Furn1zor: Ferma Bărăgan
+C.U.I.: 9100011482
+Atribut fiscal: RO
+Nr.Reg.Com.: J21/312/2008
+Sed1u: DN2A km 18, Slobozia, jud. Ialomița, 920001
+
+Cumparator: Livada Verde Agro SRL
+CIF RO9100001233  Str. Fabricii nr. 12, Cluj-Napoca, jud. Cluj, 400620
+
+1) Grâu panificație
+    val. 24 780,00  | cant. 21 t  | p.u. 1 180,00  | TVA: taxare inversa
+2) Porumb boabe
+    val. 5 280,00  | cant. 5,5 t  | p.u. 960,00  | TVA: taxare inversa
+3) Semințe floarea-soarelui
+    val. 1 465,80  | cant. 349 kg  | p.u. 4,20  | TVA 11
+
+T0TAL fara TVA ........ 31 525,80
+TVA ................... 161,24
+T0TAL DE PLATA (le1) .. 31 687,04
+
+Termen de plata: 15 zile de la emitere
+Taxare inversa conform art. 331 din Codul fiscal.

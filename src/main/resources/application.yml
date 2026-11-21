@@ -1,0 +1,32 @@
+# Only the `mcp` command boots Spring; the CLI commands run without it.
+spring:
+  application:
+    name: ro-einvoice-agent
+  main:
+    banner-mode: off
+    web-application-type: none
+  ai:
+    mcp:
+      server:
+        name: ro-einvoice
+        version: 0.1.0
+        type: SYNC
+        stdio: true
+        instructions: >
+          Tools for Romania's e-Factura: company_lookup (ANAF register), validate_invoice (CIUS-RO rules,
+          optionally ANAF's official validator) and extract_invoice (supplier invoice -> validated UBL XML).
+
+# stdout belongs to the MCP protocol: no console logging.
+logging:
+  pattern:
+    console: ""
+  file:
+    name: ${java.io.tmpdir}/ro-einvoice-mcp.log
+  level:
+    root: WARN
+    ro.einvoice: INFO
+
+einvoice:
+  model: claude-opus-5-5
+  effort: low
+  registry: anaf

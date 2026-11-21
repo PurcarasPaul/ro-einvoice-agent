@@ -1,0 +1,25 @@
+FACTURA / INVOICE  nr. FCB 0474
+Data / Date: 14.09.2026   Scadență / Due date: 29.09.2026
+Monedă / Currency: RON
+
+Furnizor / Supplier: Ferma Câmpia Bărăganului S.R.L.
+  CUI / VAT ID: RO9100011482
+  Nr. ORC / Reg. no.: J21/312/2008
+  Adresă / Address: DN2A km 18, Slobozia, jud. Ialomița, 920001
+
+Client / Customer: Brutăria Spicul de Aur S.R.L.
+  CUI / VAT ID: RO9100005197
+  Nr. ORC / Reg. no.: J08/2210/2014
+  Adresă / Address: Str. Lungă nr. 203, Brașov, jud. Brașov, 500058
+
+1. Grâu panificație
+   14 t x 1.180,00 = 16.520,00   TVA/VAT TI
+2. Porumb boabe
+   26,5 t x 960,00 = 25.440,00   TVA/VAT TI
+3. Semințe floarea-soarelui
+   442 kg x 4,20 = 1.856,40   TVA/VAT 11%
+
+Bază impozabilă / Net: 43.816,40
+TVA / VAT: 204,20
+Total / Grand total: 44.020,60 RON
+Taxare inversă conform art. 331 din Codul fiscal.

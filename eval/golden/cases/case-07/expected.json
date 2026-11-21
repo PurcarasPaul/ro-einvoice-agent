@@ -1,0 +1,67 @@
+{
+  "number" : "ALB/0446",
+  "issueDate" : "2026-09-05",
+  "dueDate" : "2026-09-20",
+  "typeCode" : "380",
+  "currency" : "RON",
+  "taxCurrency" : null,
+  "seller" : {
+    "name" : "Atelier Lemn Bucovina S.R.L.",
+    "vatId" : "RO9100007660",
+    "companyId" : "J33/640/2013",
+    "address" : {
+      "street" : "Calea Unirii nr. 31",
+      "city" : "Suceava",
+      "subdivision" : "RO-SV",
+      "postalCode" : "720015",
+      "countryCode" : "RO"
+    }
+  },
+  "buyer" : {
+    "name" : "Cărămida Albastră Construct S.R.L.",
+    "vatId" : "RO9100002484",
+    "companyId" : "J22/905/2011",
+    "address" : {
+      "street" : "Șos. Păcurari nr. 87",
+      "city" : "Iași",
+      "subdivision" : "RO-IS",
+      "postalCode" : "700545",
+      "countryCode" : "RO"
+    }
+  },
+  "lines" : [ {
+    "description" : "Cherestea brad 50x100 mm",
+    "quantity" : 31.5,
+    "unitCode" : "MTQ",
+    "unitPrice" : 1450.00,
+    "netAmount" : 45675.00,
+    "vatCategory" : "AE",
+    "vatRate" : 0
+  }, {
+    "description" : "Grinzi stejar 150x150 mm",
+    "quantity" : 22,
+    "unitCode" : "MTQ",
+    "unitPrice" : 3200.00,
+    "netAmount" : 70400.00,
+    "vatCategory" : "AE",
+    "vatRate" : 0
+  } ],
+  "vatBreakdown" : [ {
+    "category" : "AE",
+    "rate" : 0,
+    "taxableAmount" : 116075.00,
+    "taxAmount" : 0.00,
+    "exemptionReasonCode" : "VATEX-EU-AE",
+    "exemptionReason" : "Taxare inversă"
+  } ],
+  "totals" : {
+    "lineExtension" : 116075.00,
+    "taxExclusive" : 116075.00,
+    "vatAmount" : 0.00,
+    "taxInclusive" : 116075.00,
+    "payable" : 116075.00,
+    "vatAmountTaxCurrency" : null
+  },
+  "note" : null,
+  "delivery" : null
+}

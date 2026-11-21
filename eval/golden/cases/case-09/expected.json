@@ -1,0 +1,70 @@
+{
+  "number" : "ARC-INV-0131",
+  "issueDate" : "2026-10-13",
+  "dueDate" : "2026-11-12",
+  "typeCode" : "380",
+  "currency" : "EUR",
+  "taxCurrency" : "RON",
+  "seller" : {
+    "name" : "Soft Arcadia Labs S.R.L.",
+    "vatId" : "RO9100010240",
+    "companyId" : "J40/8890/2020",
+    "address" : {
+      "street" : "Str. Buzești nr. 71, et. 4",
+      "city" : "SECTOR1",
+      "subdivision" : "RO-B",
+      "postalCode" : "011013",
+      "countryCode" : "RO"
+    }
+  },
+  "buyer" : {
+    "name" : "Nordlicht Maschinenbau GmbH",
+    "vatId" : "DE999000111",
+    "companyId" : null,
+    "address" : {
+      "street" : "Industriestraße 14",
+      "city" : "Stuttgart",
+      "subdivision" : "DE-BW",
+      "postalCode" : "70565",
+      "countryCode" : "DE"
+    }
+  },
+  "lines" : [ {
+    "description" : "Software development services",
+    "quantity" : 4,
+    "unitCode" : "HUR",
+    "unitPrice" : 45.00,
+    "netAmount" : 180.00,
+    "vatCategory" : "K",
+    "vatRate" : 0
+  }, {
+    "description" : "Cloud hosting management",
+    "quantity" : 1,
+    "unitCode" : "MON",
+    "unitPrice" : 310.00,
+    "netAmount" : 310.00,
+    "vatCategory" : "K",
+    "vatRate" : 0
+  } ],
+  "vatBreakdown" : [ {
+    "category" : "K",
+    "rate" : 0,
+    "taxableAmount" : 490.00,
+    "taxAmount" : 0.00,
+    "exemptionReasonCode" : "VATEX-EU-IC",
+    "exemptionReason" : "Livrare intracomunitară scutită conform art. 294 alin. (2) lit. a) Cod fiscal"
+  } ],
+  "totals" : {
+    "lineExtension" : 490.00,
+    "taxExclusive" : 490.00,
+    "vatAmount" : 0.00,
+    "taxInclusive" : 490.00,
+    "payable" : 490.00,
+    "vatAmountTaxCurrency" : 0.00
+  },
+  "note" : null,
+  "delivery" : {
+    "date" : "2026-10-13",
+    "countryCode" : "DE"
+  }
+}

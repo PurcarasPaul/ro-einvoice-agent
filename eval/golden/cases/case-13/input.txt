@@ -1,0 +1,23 @@
+FACTURA / INVOICE  nr. SPN0142
+Data / Date: 16.09.2026   Scadență / Due date: 16.10.2026
+Monedă / Currency: EUR
+
+Furnizor / Supplier: Studio Pixel Nord S.R.L.
+  CUI / VAT ID: RO9100003714
+  Nr. ORC / Reg. no.: J40/14522/2019
+  Adresă / Address: Bd. Unirii nr. 45, bl. E3, ap. 12, Sector 3, București, 030823
+
+Client / Customer: Țesătoria Mureșeană S.A.
+  CUI / VAT ID: RO9100004957
+  Nr. ORC / Reg. no.: J26/77/1998
+  Adresă / Address: Str. Gheorghe Doja nr. 156, Târgu Mureș, jud. Mureș, 540146
+
+1. Brand design package
+   3 serv x 900,00 = 2.700,00   TVA/VAT 21%
+2. UI design hours
+   28 ore x 36,00 = 1.008,00   TVA/VAT 21%
+
+Bază impozabilă / Net: 3.708,00
+TVA / VAT: 778,68
+Total / Grand total: 4.486,68 EUR
+Curs / Rate 1 EUR = 5,0874 RON;  TVA în lei / VAT in RON: 3.961,46

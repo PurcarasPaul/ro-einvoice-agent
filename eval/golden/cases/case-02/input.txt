@@ -1,0 +1,27 @@
+F A C T U R A        Nr. CAB 0894
+Data emiter11: 02/10/2026
+
+Furn1zor: Cărămida Albastră
+C.U.I.: 9100002484
+Atribut fiscal: RO
+Nr.Reg.Com.: J22/905/2011
+Sed1u: Șos. Păcurari nr. 87, Iași, jud. Iași, 700545
+
+Cumparator: Logistic Dunarea Trans SRL
+CIF RO9100008835  Str. Portului nr. 64, Galati, jud. Galati, 800025
+
+1) Cărămidă Porotherm 25
+    N+F
+    val. 942,00  | cant. 120 buc  | p.u. 7,85  | TVA 21
+2) Ciment Portland 40 kg
+    val. 32,50  | cant. 1 buc  | p.u. 32,50  | TVA 21
+3) Mortar adeziv 25 kg
+    val. 2 884,00  | cant. 70 buc  | p.u. 41,20  | TVA 21
+4) Plasă sudată 2x3 m
+    val. 4 717,00  | cant. 53 buc  | p.u. 89,00  | TVA 21
+
+T0TAL fara TVA ........ 8 575,50
+TVA ................... 1 800,86
+T0TAL DE PLATA (le1) .. 10 376,36
+
+Termen de plata: 30 zile de la emitere

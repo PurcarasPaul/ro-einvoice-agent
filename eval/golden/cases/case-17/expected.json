@@ -1,0 +1,67 @@
+{
+  "number" : "TM-EXP-0638",
+  "issueDate" : "2026-09-17",
+  "dueDate" : "2026-10-17",
+  "typeCode" : "380",
+  "currency" : "RON",
+  "taxCurrency" : null,
+  "seller" : {
+    "name" : "Țesătoria Mureșeană S.A.",
+    "vatId" : "RO9100004957",
+    "companyId" : "J26/77/1998",
+    "address" : {
+      "street" : "Str. Gheorghe Doja nr. 156",
+      "city" : "Târgu Mureș",
+      "subdivision" : "RO-MS",
+      "postalCode" : "540146",
+      "countryCode" : "RO"
+    }
+  },
+  "buyer" : {
+    "name" : "Studio Pixel Nord S.R.L.",
+    "vatId" : "RO9100003714",
+    "companyId" : "J40/14522/2019",
+    "address" : {
+      "street" : "Bd. Unirii nr. 45, bl. E3, ap. 12",
+      "city" : "SECTOR3",
+      "subdivision" : "RO-B",
+      "postalCode" : "030823",
+      "countryCode" : "RO"
+    }
+  },
+  "lines" : [ {
+    "description" : "Țesătură in 100%, lățime 150 cm",
+    "quantity" : 94,
+    "unitCode" : "MTR",
+    "unitPrice" : 38.40,
+    "netAmount" : 3609.60,
+    "vatCategory" : "S",
+    "vatRate" : 21
+  }, {
+    "description" : "Pânză bumbac organic",
+    "quantity" : 123,
+    "unitCode" : "MTR",
+    "unitPrice" : 24.75,
+    "netAmount" : 3044.25,
+    "vatCategory" : "S",
+    "vatRate" : 21
+  } ],
+  "vatBreakdown" : [ {
+    "category" : "S",
+    "rate" : 21,
+    "taxableAmount" : 6653.85,
+    "taxAmount" : 1397.31,
+    "exemptionReasonCode" : null,
+    "exemptionReason" : null
+  } ],
+  "totals" : {
+    "lineExtension" : 6653.85,
+    "taxExclusive" : 6653.85,
+    "vatAmount" : 1397.31,
+    "taxInclusive" : 8051.16,
+    "payable" : 8051.16,
+    "vatAmountTaxCurrency" : null
+  },
+  "note" : null,
+  "delivery" : null
+}

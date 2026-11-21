@@ -1,0 +1,67 @@
+{
+  "number" : "VET 0486",
+  "issueDate" : "2026-11-10",
+  "dueDate" : "2026-11-25",
+  "typeCode" : "380",
+  "currency" : "RON",
+  "taxCurrency" : null,
+  "seller" : {
+    "name" : "Clinica Veterinară Lăbuța S.R.L.",
+    "vatId" : null,
+    "companyId" : "9100009075",
+    "address" : {
+      "street" : "Str. Ștefan cel Mare nr. 4",
+      "city" : "Timișoara",
+      "subdivision" : "RO-TM",
+      "postalCode" : "300171",
+      "countryCode" : "RO"
+    }
+  },
+  "buyer" : {
+    "name" : "Logistic Dunărea Trans S.R.L.",
+    "vatId" : null,
+    "companyId" : "9100008835",
+    "address" : {
+      "street" : "Str. Portului nr. 64",
+      "city" : "Galați",
+      "subdivision" : "RO-GL",
+      "postalCode" : "800025",
+      "countryCode" : "RO"
+    }
+  },
+  "lines" : [ {
+    "description" : "Consult veterinar câine pază",
+    "quantity" : 2,
+    "unitCode" : "C62",
+    "unitPrice" : 150.00,
+    "netAmount" : 300.00,
+    "vatCategory" : "O",
+    "vatRate" : null
+  }, {
+    "description" : "Vaccin antirabic",
+    "quantity" : 4,
+    "unitCode" : "H87",
+    "unitPrice" : 80.00,
+    "netAmount" : 320.00,
+    "vatCategory" : "O",
+    "vatRate" : null
+  } ],
+  "vatBreakdown" : [ {
+    "category" : "O",
+    "rate" : 0,
+    "taxableAmount" : 620.00,
+    "taxAmount" : 0.00,
+    "exemptionReasonCode" : "VATEX-EU-O",
+    "exemptionReason" : "Neplătitor de TVA"
+  } ],
+  "totals" : {
+    "lineExtension" : 620.00,
+    "taxExclusive" : 620.00,
+    "vatAmount" : 0.00,
+    "taxInclusive" : 620.00,
+    "payable" : 620.00,
+    "vatAmountTaxCurrency" : null
+  },
+  "note" : null,
+  "delivery" : null
+}

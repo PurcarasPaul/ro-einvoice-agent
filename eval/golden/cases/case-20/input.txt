@@ -1,0 +1,23 @@
+F A C T U R A        Nr. LDT-0117
+Data emiter11: 08/10/2026
+
+Furn1zor: Dunărea Trans
+C.U.I.: 9100008835
+Atribut fiscal: RO
+Nr.Reg.Com.: J17/1456/2010
+Sed1u: Str. Portului nr. 64, Galați, jud. Galați, 800025
+
+Cumparator: Ferma Campia Baraganului SRL
+CIF RO9100011482  DN2A km 18, Slobozia, jud. Ialomita, 920001
+
+1) Transport marfă Galați –
+    București
+    val. 4 800,00  | cant. 2 cursă  | p.u. 2 400,00  | TVA 21
+2) Manipulare paleți
+    val. 2 345,00  | cant. 67 buc  | p.u. 35,00  | TVA 21
+
+T0TAL fara TVA ........ 7 145,00
+TVA ................... 1 500,45
+T0TAL DE PLATA (le1) .. 8 645,45
+
+Termen de plata: 30 zile de la emitere

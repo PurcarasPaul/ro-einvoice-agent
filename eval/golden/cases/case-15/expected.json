@@ -1,0 +1,91 @@
+{
+  "number" : "CAB 0794",
+  "issueDate" : "2026-11-08",
+  "dueDate" : "2026-12-08",
+  "typeCode" : "380",
+  "currency" : "RON",
+  "taxCurrency" : null,
+  "seller" : {
+    "name" : "Cărămida Albastră Construct S.R.L.",
+    "vatId" : "RO9100002484",
+    "companyId" : "J22/905/2011",
+    "address" : {
+      "street" : "Șos. Păcurari nr. 87",
+      "city" : "Iași",
+      "subdivision" : "RO-IS",
+      "postalCode" : "700545",
+      "countryCode" : "RO"
+    }
+  },
+  "buyer" : {
+    "name" : "Energo Solar Vest S.R.L.",
+    "vatId" : "RO9100012615",
+    "companyId" : "J05/2788/2018",
+    "address" : {
+      "street" : "Str. Republicii nr. 28",
+      "city" : "Oradea",
+      "subdivision" : "RO-BH",
+      "postalCode" : "410167",
+      "countryCode" : "RO"
+    }
+  },
+  "lines" : [ {
+    "description" : "Cărămidă Porotherm 25 N+F",
+    "quantity" : 104,
+    "unitCode" : "H87",
+    "unitPrice" : 7.85,
+    "netAmount" : 816.40,
+    "vatCategory" : "S",
+    "vatRate" : 21
+  }, {
+    "description" : "Ciment Portland 40 kg",
+    "quantity" : 14,
+    "unitCode" : "H87",
+    "unitPrice" : 32.50,
+    "netAmount" : 455.00,
+    "vatCategory" : "S",
+    "vatRate" : 21
+  }, {
+    "description" : "Mortar adeziv 25 kg",
+    "quantity" : 88,
+    "unitCode" : "H87",
+    "unitPrice" : 41.20,
+    "netAmount" : 3625.60,
+    "vatCategory" : "S",
+    "vatRate" : 21
+  }, {
+    "description" : "Plasă sudată 2x3 m",
+    "quantity" : 79,
+    "unitCode" : "H87",
+    "unitPrice" : 89.00,
+    "netAmount" : 7031.00,
+    "vatCategory" : "S",
+    "vatRate" : 21
+  }, {
+    "description" : "Transport materiale pe șantier",
+    "quantity" : 2,
+    "unitCode" : "C62",
+    "unitPrice" : 350.00,
+    "netAmount" : 700.00,
+    "vatCategory" : "S",
+    "vatRate" : 21
+  } ],
+  "vatBreakdown" : [ {
+    "category" : "S",
+    "rate" : 21,
+    "taxableAmount" : 12628.00,
+    "taxAmount" : 2651.88,
+    "exemptionReasonCode" : null,
+    "exemptionReason" : null
+  } ],
+  "totals" : {
+    "lineExtension" : 12628.00,
+    "taxExclusive" : 12628.00,
+    "vatAmount" : 2651.88,
+    "taxInclusive" : 15279.88,
+    "payable" : 15279.88,
+    "vatAmountTaxCurrency" : null
+  },
+  "note" : null,
+  "delivery" : null
+}

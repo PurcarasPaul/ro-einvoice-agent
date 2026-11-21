@@ -1,0 +1,26 @@
+F A C T U R A        Nr. BSA 0829
+Data emiter11: 21/09/2026
+
+Furn1zor: Spicul de Aur
+C.U.I.: 9100005197
+Atribut fiscal: RO
+Nr.Reg.Com.: J08/2210/2014
+Sed1u: Str. Lungă nr. 203, Brașov, jud. Brașov, 500058
+
+Cumparator: Clinica Veterinara Labuta SRL
+CIF 9100009075  Str. Stefan cel Mare nr. 4, Timisoara, jud. Timis, 300171
+
+1) Pâine albă feliată 500 g
+    val. 273,00  | cant. 42 buc  | p.u. 6,50  | TVA 11
+2) Cozonac cu nucă 1 kg
+    val. 4 066,00  | cant. 107 buc  | p.u. 38,00  | TVA 11
+3) Covrigi cu susan
+    val. 246,40  | cant. 112 buc  | p.u. 2,20  | TVA 11
+4) Ambalaj cadou carton
+    val. 128,00  | cant. 32 buc  | p.u. 4,00  | TVA 21
+
+T0TAL fara TVA ........ 4 713,40
+TVA ................... 531,27
+T0TAL DE PLATA (le1) .. 5 244,67
+
+Termen de plata: 30 zile de la emitere

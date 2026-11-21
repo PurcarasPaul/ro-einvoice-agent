@@ -1,0 +1,126 @@
+[ {
+  "id" : "case-01",
+  "layout" : "ro",
+  "input" : "input.txt",
+  "tags" : [ "ro", "vat-s" ]
+}, {
+  "id" : "case-02",
+  "layout" : "scan",
+  "input" : "input.txt",
+  "tags" : [ "scan", "vat-s" ]
+}, {
+  "id" : "case-03",
+  "layout" : "bilingual",
+  "input" : "input.pdf",
+  "tags" : [ "bilingual", "pdf", "vat-s", "bucharest" ]
+}, {
+  "id" : "case-04",
+  "layout" : "en",
+  "input" : "input.txt",
+  "tags" : [ "en", "foreign-currency", "vat-k", "eu-buyer" ]
+}, {
+  "id" : "case-05",
+  "layout" : "scan",
+  "input" : "input.txt",
+  "tags" : [ "scan", "multi-rate", "vat-s" ]
+}, {
+  "id" : "case-06",
+  "layout" : "email",
+  "input" : "input.txt",
+  "tags" : [ "email", "vat-o", "non-vat-seller" ]
+}, {
+  "id" : "case-07",
+  "layout" : "ro",
+  "input" : "input.txt",
+  "tags" : [ "ro", "vat-ae" ]
+}, {
+  "id" : "case-08",
+  "layout" : "receipt",
+  "input" : "input.txt",
+  "tags" : [ "receipt", "foreign-currency", "vat-k", "eu-buyer" ]
+}, {
+  "id" : "case-09",
+  "layout" : "en",
+  "input" : "input.txt",
+  "tags" : [ "en", "foreign-currency", "vat-k", "bucharest", "eu-buyer" ]
+}, {
+  "id" : "case-10",
+  "layout" : "bilingual",
+  "input" : "input.txt",
+  "tags" : [ "bilingual", "multi-rate", "vat-ae", "vat-s" ]
+}, {
+  "id" : "case-11",
+  "layout" : "ro",
+  "input" : "input.pdf",
+  "tags" : [ "ro", "pdf", "vat-s" ]
+}, {
+  "id" : "case-12",
+  "layout" : "pipes",
+  "input" : "input.txt",
+  "tags" : [ "pipes", "vat-o", "non-vat-seller" ]
+}, {
+  "id" : "case-13",
+  "layout" : "bilingual",
+  "input" : "input.txt",
+  "tags" : [ "bilingual", "foreign-currency", "vat-s", "bucharest" ]
+}, {
+  "id" : "case-14",
+  "layout" : "email",
+  "input" : "input.txt",
+  "tags" : [ "email", "vat-s", "bucharest" ]
+}, {
+  "id" : "case-15",
+  "layout" : "scan",
+  "input" : "input.txt",
+  "tags" : [ "scan", "vat-s" ]
+}, {
+  "id" : "case-16",
+  "layout" : "scan",
+  "input" : "input.txt",
+  "tags" : [ "scan", "vat-s" ]
+}, {
+  "id" : "case-17",
+  "layout" : "pipes",
+  "input" : "input.txt",
+  "tags" : [ "pipes", "vat-s", "bucharest" ]
+}, {
+  "id" : "case-18",
+  "layout" : "bilingual",
+  "input" : "input.txt",
+  "tags" : [ "bilingual", "foreign-currency", "vat-k", "eu-buyer" ]
+}, {
+  "id" : "case-19",
+  "layout" : "email",
+  "input" : "input.txt",
+  "tags" : [ "email", "vat-s", "bucharest" ]
+}, {
+  "id" : "case-20",
+  "layout" : "scan",
+  "input" : "input.txt",
+  "tags" : [ "scan", "vat-s" ]
+}, {
+  "id" : "case-21",
+  "layout" : "en",
+  "input" : "input.pdf",
+  "tags" : [ "en", "pdf", "foreign-currency", "vat-s" ]
+}, {
+  "id" : "case-22",
+  "layout" : "scan",
+  "input" : "input.txt",
+  "tags" : [ "scan", "multi-rate", "vat-ae", "vat-s" ]
+}, {
+  "id" : "case-23",
+  "layout" : "ro",
+  "input" : "input.txt",
+  "tags" : [ "ro", "vat-o", "non-vat-seller" ]
+}, {
+  "id" : "case-24",
+  "layout" : "receipt",
+  "input" : "input.txt",
+  "tags" : [ "receipt", "vat-s", "bucharest" ]
+}, {
+  "id" : "case-25",
+  "layout" : "bilingual",
+  "input" : "input.txt",
+  "tags" : [ "bilingual", "vat-s", "bucharest" ]
+} ]

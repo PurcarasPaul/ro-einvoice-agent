@@ -1,0 +1,82 @@
+{
+  "number" : "FCB 0474",
+  "issueDate" : "2026-09-14",
+  "dueDate" : "2026-09-29",
+  "typeCode" : "380",
+  "currency" : "RON",
+  "taxCurrency" : null,
+  "seller" : {
+    "name" : "Ferma Câmpia Bărăganului S.R.L.",
+    "vatId" : "RO9100011482",
+    "companyId" : "J21/312/2008",
+    "address" : {
+      "street" : "DN2A km 18",
+      "city" : "Slobozia",
+      "subdivision" : "RO-IL",
+      "postalCode" : "920001",
+      "countryCode" : "RO"
+    }
+  },
+  "buyer" : {
+    "name" : "Brutăria Spicul de Aur S.R.L.",
+    "vatId" : "RO9100005197",
+    "companyId" : "J08/2210/2014",
+    "address" : {
+      "street" : "Str. Lungă nr. 203",
+      "city" : "Brașov",
+      "subdivision" : "RO-BV",
+      "postalCode" : "500058",
+      "countryCode" : "RO"
+    }
+  },
+  "lines" : [ {
+    "description" : "Grâu panificație",
+    "quantity" : 14,
+    "unitCode" : "TNE",
+    "unitPrice" : 1180.00,
+    "netAmount" : 16520.00,
+    "vatCategory" : "AE",
+    "vatRate" : 0
+  }, {
+    "description" : "Porumb boabe",
+    "quantity" : 26.5,
+    "unitCode" : "TNE",
+    "unitPrice" : 960.00,
+    "netAmount" : 25440.00,
+    "vatCategory" : "AE",
+    "vatRate" : 0
+  }, {
+    "description" : "Semințe floarea-soarelui",
+    "quantity" : 442,
+    "unitCode" : "KGM",
+    "unitPrice" : 4.20,
+    "netAmount" : 1856.40,
+    "vatCategory" : "S",
+    "vatRate" : 11
+  } ],
+  "vatBreakdown" : [ {
+    "category" : "AE",
+    "rate" : 0,
+    "taxableAmount" : 41960.00,
+    "taxAmount" : 0.00,
+    "exemptionReasonCode" : "VATEX-EU-AE",
+    "exemptionReason" : "Taxare inversă"
+  }, {
+    "category" : "S",
+    "rate" : 11,
+    "taxableAmount" : 1856.40,
+    "taxAmount" : 204.20,
+    "exemptionReasonCode" : null,
+    "exemptionReason" : null
+  } ],
+  "totals" : {
+    "lineExtension" : 43816.40,
+    "taxExclusive" : 43816.40,
+    "vatAmount" : 204.20,
+    "taxInclusive" : 44020.60,
+    "payable" : 44020.60,
+    "vatAmountTaxCurrency" : null
+  },
+  "note" : null,
+  "delivery" : null
+}

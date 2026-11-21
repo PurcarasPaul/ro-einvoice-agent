@@ -1,0 +1,3 @@
+@echo off
+rem Thin wrapper: einvoice [command] ...
+java -jar "%~dp0target\ro-einvoice-agent.jar" %*

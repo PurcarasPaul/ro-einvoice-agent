@@ -1,0 +1,23 @@
+INVOICE ARC-INV-0131
+Date: 13 October 2026
+Due: 2026-11-12
+
+From: Soft Arcadia Labs S.R.L.
+  VAT No: RO9100010240
+  Company reg.: J40/8890/2020
+  Address: Str. Buzești nr. 71, et. 4, Sector 1, București, 011013
+
+Bill to: Nordlicht Maschinenbau GmbH
+  VAT No: DE999000111
+  Address: Industriestraße 14, 70565 Stuttgart, Baden-Württemberg, Germany
+
+Description                                         Qty   Unit   Unit price       Amount      VAT
+Software development services                         4      h        45.00       180.00 0% (scutit)
+Cloud hosting management                              1  month       310.00       310.00 0% (scutit)
+
+Subtotal (EUR): 490.00
+VAT: 0.00
+Total due (EUR): 490.00
+Exchange rate (BNR): 1 EUR = 5.0874 RON. VAT in RON: 0.00
+Intra-community supply exempt from VAT, art. 294(2)(a) Romanian Fiscal Code / art. 138 Directive 2006/112/EC.
+Delivered on 2026-10-13 to DE.

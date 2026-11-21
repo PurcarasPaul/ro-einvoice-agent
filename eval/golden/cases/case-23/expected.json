@@ -1,0 +1,75 @@
+{
+  "number" : "CFD-0113",
+  "issueDate" : "2026-09-30",
+  "dueDate" : "2026-10-15",
+  "typeCode" : "380",
+  "currency" : "RON",
+  "taxCurrency" : null,
+  "seller" : {
+    "name" : "Consult Fiscal Delta S.R.L.",
+    "vatId" : null,
+    "companyId" : "9100006427",
+    "address" : {
+      "street" : "Str. Mircea cel Bătrân nr. 9",
+      "city" : "Constanța",
+      "subdivision" : "RO-CT",
+      "postalCode" : "900663",
+      "countryCode" : "RO"
+    }
+  },
+  "buyer" : {
+    "name" : "Atelier Lemn Bucovina S.R.L.",
+    "vatId" : null,
+    "companyId" : "9100007660",
+    "address" : {
+      "street" : "Calea Unirii nr. 31",
+      "city" : "Suceava",
+      "subdivision" : "RO-SV",
+      "postalCode" : "720015",
+      "countryCode" : "RO"
+    }
+  },
+  "lines" : [ {
+    "description" : "Servicii contabilitate lunară",
+    "quantity" : 3,
+    "unitCode" : "MON",
+    "unitPrice" : 750.00,
+    "netAmount" : 2250.00,
+    "vatCategory" : "O",
+    "vatRate" : null
+  }, {
+    "description" : "Întocmire bilanț anual",
+    "quantity" : 1,
+    "unitCode" : "C62",
+    "unitPrice" : 1200.00,
+    "netAmount" : 1200.00,
+    "vatCategory" : "O",
+    "vatRate" : null
+  }, {
+    "description" : "Consultanță fiscală",
+    "quantity" : 62,
+    "unitCode" : "HUR",
+    "unitPrice" : 150.00,
+    "netAmount" : 9300.00,
+    "vatCategory" : "O",
+    "vatRate" : null
+  } ],
+  "vatBreakdown" : [ {
+    "category" : "O",
+    "rate" : 0,
+    "taxableAmount" : 12750.00,
+    "taxAmount" : 0.00,
+    "exemptionReasonCode" : "VATEX-EU-O",
+    "exemptionReason" : "Neplătitor de TVA"
+  } ],
+  "totals" : {
+    "lineExtension" : 12750.00,
+    "taxExclusive" : 12750.00,
+    "vatAmount" : 0.00,
+    "taxInclusive" : 12750.00,
+    "payable" : 12750.00,
+    "vatAmountTaxCurrency" : null
+  },
+  "note" : null,
+  "delivery" : null
+}

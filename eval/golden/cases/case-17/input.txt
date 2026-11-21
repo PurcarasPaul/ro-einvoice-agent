@@ -1,0 +1,18 @@
+# Factura fiscala TM-EXP-0638
+
+| Câmp | Valoare |
+|---|---|
+| Data | 2026-09-17 |
+| Scadenta | 2026-10-17 |
+| Furnizor | Țesătoria Mureșeană S.A., CIF RO9100004957, Reg. Com. J26/77/1998, Str. Gheorghe Doja nr. 156, Târgu Mureș, jud. Mureș, 540146 |
+| Client | Studio Pixel Nord S.R.L., CIF RO9100003714, Reg. Com. J40/14522/2019, Bd. Unirii nr. 45, bl. E3, ap. 12, Sector 3, București, 030823 |
+
+| # | Produs | UM | Cant | Pret | Valoare | Cota TVA |
+|---|---|---|---|---|---|---|
+| 1 | Țesătură in 100%, lățime 150 cm | m | 94 | 38,40 | 3.609,60 | 21% |
+| 2 | Pânză bumbac organic | m | 123 | 24,75 | 3.044,25 | 21% |
+
+**Total net:** 6.653,85 lei  
+**TVA:** 1.397,31 lei  
+**Total:** 8.051,16 lei
+

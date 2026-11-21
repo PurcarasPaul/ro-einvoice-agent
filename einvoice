@@ -1,0 +1,3 @@
+#!/usr/bin/env sh
+# Thin wrapper: ./einvoice <command> ...
+exec java -jar "$(dirname "$0")/target/ro-einvoice-agent.jar" "$@"

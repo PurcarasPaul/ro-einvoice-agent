@@ -1,0 +1,26 @@
+FACTURĂ
+Seria și nr.: LVA-2026-0687    Data emiterii: 19.11.2026
+Termen de plată: 04.12.2026
+Moneda: RON
+
+FURNIZOR: Livada Verde Agro S.R.L.
+  CIF: RO9100001233
+  Reg. Com.: J12/1187/2016
+  Sediul: Str. Fabricii nr. 12, Cluj-Napoca, jud. Cluj, 400620
+
+CUMPĂRĂTOR: Brutăria Spicul de Aur S.R.L.
+  CIF: RO9100005197
+  Reg. Com.: J08/2210/2014
+  Sediul: Str. Lungă nr. 203, Brașov, jud. Brașov, 500058
+
+Nr. Denumire produse/servicii                 U.M.   Cant.      Preț unitar   Valoare      TVA
+1   Mere Ionatan, calibru 65+                    kg     433        3,60          1.558,80     11%
+2   Pere Williams                                kg     412        5,40          2.224,80     11%
+3   Prune uscate ambalate 500 g                  buc    19         12,50         237,50       11%
+4   Suc de mere natural 3 l                      buc    65         24,90         1.618,50     11%
+
+Total fără TVA: 5.639,60 RON
+TVA 11% (bază 5.639,60): 620,36
+Total TVA: 620,36
+TOTAL DE PLATĂ: 6.259,96 RON
+Factura circulă fără semnătură și ștampilă conform art. 319 alin. (29) Cod fiscal.

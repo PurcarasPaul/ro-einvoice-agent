@@ -1,0 +1,24 @@
+FACTURĂ
+Seria și nr.: ALB/0446    Data emiterii: 05.09.2026
+Termen de plată: 20.09.2026
+Moneda: RON
+
+FURNIZOR: Atelier Lemn Bucovina S.R.L.
+  CIF: RO9100007660
+  Reg. Com.: J33/640/2013
+  Sediul: Calea Unirii nr. 31, Suceava, jud. Suceava, 720015
+
+CUMPĂRĂTOR: Cărămida Albastră Construct S.R.L.
+  CIF: RO9100002484
+  Reg. Com.: J22/905/2011
+  Sediul: Șos. Păcurari nr. 87, Iași, jud. Iași, 700545
+
+Nr. Denumire produse/servicii                 U.M.   Cant.      Preț unitar   Valoare      TVA
+1   Cherestea brad 50x100 mm                     m3     31,5       1.450,00      45.675,00    TI
+2   Grinzi stejar 150x150 mm                     m3     22         3.200,00      70.400,00    TI
+
+Total fără TVA: 116.075,00 RON
+Total TVA: 0,00
+TOTAL DE PLATĂ: 116.075,00 RON
+Taxare inversă conform art. 331 din Codul fiscal.
+Factura circulă fără semnătură și ștampilă conform art. 319 alin. (29) Cod fiscal.

@@ -1,0 +1,133 @@
+{
+  "checkedAt" : "2026-11-21T21:04:06.557487800Z",
+  "endpoint" : "https://webservicesp.anaf.ro/prod/FCTEL/rest/validare/FACT1",
+  "ok" : 21,
+  "total" : 25,
+  "cases" : {
+    "case-01" : {
+      "codes" : [ ],
+      "ok" : true,
+      "tags" : [ "ro", "vat-s" ]
+    },
+    "case-02" : {
+      "codes" : [ ],
+      "ok" : true,
+      "tags" : [ "scan", "vat-s" ]
+    },
+    "case-03" : {
+      "codes" : [ ],
+      "ok" : true,
+      "tags" : [ "bilingual", "pdf", "vat-s", "bucharest" ]
+    },
+    "case-04" : {
+      "codes" : [ "ERRIdentif" ],
+      "ok" : false,
+      "tags" : [ "en", "foreign-currency", "vat-k", "eu-buyer" ]
+    },
+    "case-05" : {
+      "codes" : [ ],
+      "ok" : true,
+      "tags" : [ "scan", "multi-rate", "vat-s" ]
+    },
+    "case-06" : {
+      "codes" : [ ],
+      "ok" : true,
+      "tags" : [ "email", "vat-o", "non-vat-seller" ]
+    },
+    "case-07" : {
+      "codes" : [ ],
+      "ok" : true,
+      "tags" : [ "ro", "vat-ae" ]
+    },
+    "case-08" : {
+      "codes" : [ "ERRIdentif" ],
+      "ok" : false,
+      "tags" : [ "receipt", "foreign-currency", "vat-k", "eu-buyer" ]
+    },
+    "case-09" : {
+      "codes" : [ "ERRIdentif" ],
+      "ok" : false,
+      "tags" : [ "en", "foreign-currency", "vat-k", "bucharest", "eu-buyer" ]
+    },
+    "case-10" : {
+      "codes" : [ ],
+      "ok" : true,
+      "tags" : [ "bilingual", "multi-rate", "vat-ae", "vat-s" ]
+    },
+    "case-11" : {
+      "codes" : [ ],
+      "ok" : true,
+      "tags" : [ "ro", "pdf", "vat-s" ]
+    },
+    "case-12" : {
+      "codes" : [ ],
+      "ok" : true,
+      "tags" : [ "pipes", "vat-o", "non-vat-seller" ]
+    },
+    "case-13" : {
+      "codes" : [ ],
+      "ok" : true,
+      "tags" : [ "bilingual", "foreign-currency", "vat-s", "bucharest" ]
+    },
+    "case-14" : {
+      "codes" : [ ],
+      "ok" : true,
+      "tags" : [ "email", "vat-s", "bucharest" ]
+    },
+    "case-15" : {
+      "codes" : [ ],
+      "ok" : true,
+      "tags" : [ "scan", "vat-s" ]
+    },
+    "case-16" : {
+      "codes" : [ ],
+      "ok" : true,
+      "tags" : [ "scan", "vat-s" ]
+    },
+    "case-17" : {
+      "codes" : [ ],
+      "ok" : true,
+      "tags" : [ "pipes", "vat-s", "bucharest" ]
+    },
+    "case-18" : {
+      "codes" : [ "ERRIdentif" ],
+      "ok" : false,
+      "tags" : [ "bilingual", "foreign-currency", "vat-k", "eu-buyer" ]
+    },
+    "case-19" : {
+      "codes" : [ ],
+      "ok" : true,
+      "tags" : [ "email", "vat-s", "bucharest" ]
+    },
+    "case-20" : {
+      "codes" : [ ],
+      "ok" : true,
+      "tags" : [ "scan", "vat-s" ]
+    },
+    "case-21" : {
+      "codes" : [ ],
+      "ok" : true,
+      "tags" : [ "en", "pdf", "foreign-currency", "vat-s" ]
+    },
+    "case-22" : {
+      "codes" : [ ],
+      "ok" : true,
+      "tags" : [ "scan", "multi-rate", "vat-ae", "vat-s" ]
+    },
+    "case-23" : {
+      "codes" : [ ],
+      "ok" : true,
+      "tags" : [ "ro", "vat-o", "non-vat-seller" ]
+    },
+    "case-24" : {
+      "codes" : [ ],
+      "ok" : true,
+      "tags" : [ "receipt", "vat-s", "bucharest" ]
+    },
+    "case-25" : {
+      "codes" : [ ],
+      "ok" : true,
+      "tags" : [ "bilingual", "vat-s", "bucharest" ]
+    }
+  }
+}

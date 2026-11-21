@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "ro-einvoice": {
+      "command": "java",
+      "args": ["-jar", "target/ro-einvoice-agent.jar", "mcp"]
+    }
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "number" : "ALB/0510",
+  "issueDate" : "2026-10-13",
+  "dueDate" : "2026-10-28",
+  "typeCode" : "380",
+  "currency" : "EUR",
+  "taxCurrency" : "RON",
+  "seller" : {
+    "name" : "Atelier Lemn Bucovina S.R.L.",
+    "vatId" : "RO9100007660",
+    "companyId" : "J33/640/2013",
+    "address" : {
+      "street" : "Calea Unirii nr. 31",
+      "city" : "Suceava",
+      "subdivision" : "RO-SV",
+      "postalCode" : "720015",
+      "countryCode" : "RO"
+    }
+  },
+  "buyer" : {
+    "name" : "Atelier Lumière SARL",
+    "vatId" : "FR99999000111",
+    "companyId" : null,
+    "address" : {
+      "street" : "12 rue de la Charité",
+      "city" : "Lyon",
+      "subdivision" : "FR-69",
+      "postalCode" : "69002",
+      "countryCode" : "FR"
+    }
+  },
+  "lines" : [ {
+    "description" : "Solid oak dining table / Masă stejar masiv",
+    "quantity" : 18,
+    "unitCode" : "H87",
+    "unitPrice" : 820.00,
+    "netAmount" : 14760.00,
+    "vatCategory" : "K",
+    "vatRate" : 0
+  }, {
+    "description" : "Beech wood chair / Scaun lemn fag",
+    "quantity" : 5,
+    "unitCode" : "H87",
+    "unitPrice" : 95.00,
+    "netAmount" : 475.00,
+    "vatCategory" : "K",
+    "vatRate" : 0
+  } ],
+  "vatBreakdown" : [ {
+    "category" : "K",
+    "rate" : 0,
+    "taxableAmount" : 15235.00,
+    "taxAmount" : 0.00,
+    "exemptionReasonCode" : "VATEX-EU-IC",
+    "exemptionReason" : "Livrare intracomunitară scutită conform art. 294 alin. (2) lit. a) Cod fiscal"
+  } ],
+  "totals" : {
+    "lineExtension" : 15235.00,
+    "taxExclusive" : 15235.00,
+    "vatAmount" : 0.00,
+    "taxInclusive" : 15235.00,
+    "payable" : 15235.00,
+    "vatAmountTaxCurrency" : 0.00
+  },
+  "note" : null,
+  "delivery" : {
+    "date" : "2026-10-13",
+    "countryCode" : "FR"
+  }
+}

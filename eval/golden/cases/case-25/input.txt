@@ -1,0 +1,28 @@
+FACTURA / INVOICE  nr. CAB 0808
+Data / Date: 01.11.2026   Scadență / Due date: 01.12.2026
+Monedă / Currency: RON
+
+Furnizor / Supplier: Cărămida Albastră Construct S.R.L.
+  CUI / VAT ID: RO9100002484
+  Nr. ORC / Reg. no.: J22/905/2011
+  Adresă / Address: Șos. Păcurari nr. 87, Iași, jud. Iași, 700545
+
+Client / Customer: Studio Pixel Nord S.R.L.
+  CUI / VAT ID: RO9100003714
+  Nr. ORC / Reg. no.: J40/14522/2019
+  Adresă / Address: Bd. Unirii nr. 45, bl. E3, ap. 12, Sector 3, București, 030823
+
+1. Cărămidă Porotherm 25 N+F
+   80 buc x 7,85 = 628,00   TVA/VAT 21%
+2. Ciment Portland 40 kg
+   79 buc x 32,50 = 2.567,50   TVA/VAT 21%
+3. Mortar adeziv 25 kg
+   21 buc x 41,20 = 865,20   TVA/VAT 21%
+4. Plasă sudată 2x3 m
+   6 buc x 89,00 = 534,00   TVA/VAT 21%
+5. Transport materiale pe șantier
+   3 serv x 350,00 = 1.050,00   TVA/VAT 21%
+
+Bază impozabilă / Net: 5.644,70
+TVA / VAT: 1.185,39
+Total / Grand total: 6.830,09 RON

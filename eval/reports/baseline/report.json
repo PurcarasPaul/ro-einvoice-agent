@@ -1,0 +1,1535 @@
+{
+  "extractor" : "heuristic-baseline (no LLM)",
+  "mode" : "baseline",
+  "finishedAt" : "2026-11-21T21:06:12.006204200Z",
+  "stoppedByBudget" : false,
+  "metrics" : {
+    "cases" : 25,
+    "precision" : 0.9079,
+    "recall" : 0.7784,
+    "f1" : 0.8382,
+    "perfectInvoices" : 5,
+    "valid" : 12,
+    "validRate" : 0.48,
+    "validFirstTry" : 12,
+    "selfCorrected" : 0,
+    "meanModelCalls" : 0.0,
+    "costPerInvoiceUsd" : 0.0,
+    "totalCostUsd" : 0.0,
+    "latencyP50Ms" : 4,
+    "latencyP95Ms" : 22,
+    "tokens" : {
+      "input" : 0,
+      "output" : 0,
+      "cacheWrite" : 0,
+      "cacheRead" : 0
+    }
+  },
+  "groups" : {
+    "header" : {
+      "f1" : 0.9237,
+      "precision" : 0.9837,
+      "recall" : 0.8705
+    },
+    "parties" : {
+      "f1" : 0.9726,
+      "precision" : 0.9842,
+      "recall" : 0.9613
+    },
+    "lines" : {
+      "f1" : 0.7472,
+      "precision" : 0.8859,
+      "recall" : 0.646
+    },
+    "vat" : {
+      "f1" : 0.75,
+      "precision" : 0.8333,
+      "recall" : 0.6818
+    },
+    "totals" : {
+      "f1" : 0.7099,
+      "precision" : 0.7099,
+      "recall" : 0.7099
+    }
+  },
+  "f1ByTag" : {
+    "bilingual" : 0.9827,
+    "bucharest" : 0.8966,
+    "email" : 0.8151,
+    "en" : 0.9774,
+    "eu-buyer" : 0.9663,
+    "foreign-currency" : 0.9774,
+    "multi-rate" : 0.6744,
+    "non-vat-seller" : 0.9349,
+    "pdf" : 0.9872,
+    "pipes" : 0.8333,
+    "receipt" : 0.984,
+    "ro" : 0.9476,
+    "scan" : 0.4661,
+    "vat-ae" : 0.8377,
+    "vat-k" : 0.9663,
+    "vat-o" : 0.9349,
+    "vat-s" : 0.7878
+  },
+  "cases" : [ {
+    "id" : "case-01",
+    "tags" : [ "ro", "vat-s" ],
+    "status" : "VALID",
+    "submissions" : 1,
+    "modelCalls" : 0,
+    "f1" : 0.9643,
+    "costUsd" : 0.0,
+    "latencyMs" : 177,
+    "error" : null,
+    "mismatches" : [ {
+      "field" : "lines[1].unitCode",
+      "expected" : "KGM",
+      "actual" : "H87"
+    }, {
+      "field" : "lines[2].unitCode",
+      "expected" : "KGM",
+      "actual" : "H87"
+    } ],
+    "trace" : [ "no register match for 400620", "lines found by quantity x price = amount: 4", "valid" ]
+  }, {
+    "id" : "case-02",
+    "tags" : [ "scan", "vat-s" ],
+    "status" : "INVALID",
+    "submissions" : 1,
+    "modelCalls" : 0,
+    "f1" : 0.4773,
+    "costUsd" : 0.0,
+    "latencyMs" : 12,
+    "error" : null,
+    "mismatches" : [ {
+      "field" : "number",
+      "expected" : "CAB 0894",
+      "actual" : null
+    }, {
+      "field" : "issueDate",
+      "expected" : "2026-10-02",
+      "actual" : null
+    }, {
+      "field" : "dueDate",
+      "expected" : "2026-11-01",
+      "actual" : null
+    }, {
+      "field" : "lines[1].description",
+      "expected" : "Cărămidă Porotherm 25 N+F",
+      "actual" : "val."
+    }, {
+      "field" : "lines[1].quantity",
+      "expected" : "120",
+      "actual" : "32.50"
+    }, {
+      "field" : "lines[1].unitPrice",
+      "expected" : "7.85",
+      "actual" : "1"
+    }, {
+      "field" : "lines[1].netAmount",
+      "expected" : "942.00",
+      "actual" : "32.50"
+    }, {
+      "field" : "lines[2].description",
+      "expected" : "Ciment Portland 40 kg",
+      "actual" : null
+    }, {
+      "field" : "lines[2].quantity",
+      "expected" : "1",
+      "actual" : null
+    }, {
+      "field" : "lines[2].unitCode",
+      "expected" : "H87",
+      "actual" : null
+    }, {
+      "field" : "lines[2].unitPrice",
+      "expected" : "32.50",
+      "actual" : null
+    }, {
+      "field" : "lines[2].netAmount",
+      "expected" : "32.50",
+      "actual" : null
+    }, {
+      "field" : "lines[2].vatCategory",
+      "expected" : "S",
+      "actual" : null
+    }, {
+      "field" : "lines[2].vatRate",
+      "expected" : "21",
+      "actual" : null
+    }, {
+      "field" : "lines[3].description",
+      "expected" : "Mortar adeziv 25 kg",
+      "actual" : null
+    }, {
+      "field" : "lines[3].quantity",
+      "expected" : "70",
+      "actual" : null
+    }, {
+      "field" : "lines[3].unitCode",
+      "expected" : "H87",
+      "actual" : null
+    }, {
+      "field" : "lines[3].unitPrice",
+      "expected" : "41.20",
+      "actual" : null
+    }, {
+      "field" : "lines[3].netAmount",
+      "expected" : "2884.00",
+      "actual" : null
+    }, {
+      "field" : "lines[3].vatCategory",
+      "expected" : "S",
+      "actual" : null
+    }, {
+      "field" : "lines[3].vatRate",
+      "expected" : "21",
+      "actual" : null
+    }, {
+      "field" : "lines[4].description",
+      "expected" : "Plasă sudată 2x3 m",
+      "actual" : null
+    }, {
+      "field" : "lines[4].quantity",
+      "expected" : "53",
+      "actual" : null
+    }, {
+      "field" : "lines[4].unitCode",
+      "expected" : "H87",
+      "actual" : null
+    }, {
+      "field" : "lines[4].unitPrice",
+      "expected" : "89.00",
+      "actual" : null
+    }, {
+      "field" : "lines[4].netAmount",
+      "expected" : "4717.00",
+      "actual" : null
+    }, {
+      "field" : "lines[4].vatCategory",
+      "expected" : "S",
+      "actual" : null
+    }, {
+      "field" : "lines[4].vatRate",
+      "expected" : "21",
+      "actual" : null
+    }, {
+      "field" : "vat[S 21].taxableAmount",
+      "expected" : "8575.50",
+      "actual" : "32.50"
+    }, {
+      "field" : "vat[S 21].taxAmount",
+      "expected" : "1800.86",
+      "actual" : "6.83"
+    }, {
+      "field" : "totals.lineExtension",
+      "expected" : "8575.50",
+      "actual" : "32.50"
+    }, {
+      "field" : "totals.taxExclusive",
+      "expected" : "8575.50",
+      "actual" : "32.50"
+    }, {
+      "field" : "totals.vatAmount",
+      "expected" : "1800.86",
+      "actual" : "6.83"
+    }, {
+      "field" : "totals.taxInclusive",
+      "expected" : "10376.36",
+      "actual" : "39.33"
+    }, {
+      "field" : "totals.payable",
+      "expected" : "10376.36",
+      "actual" : "39.33"
+    } ],
+    "trace" : [ "no register match for 700545", "lines found by quantity x price = amount: 1", "3 validation error(s)" ]
+  }, {
+    "id" : "case-03",
+    "tags" : [ "bilingual", "pdf", "vat-s", "bucharest" ],
+    "status" : "VALID",
+    "submissions" : 1,
+    "modelCalls" : 0,
+    "f1" : 1.0,
+    "costUsd" : 0.0,
+    "latencyMs" : 11,
+    "error" : null,
+    "mismatches" : [ ],
+    "trace" : [ "no register match for 030823", "lines found by quantity x price = amount: 4", "valid" ]
+  }, {
+    "id" : "case-04",
+    "tags" : [ "en", "foreign-currency", "vat-k", "eu-buyer" ],
+    "status" : "INVALID",
+    "submissions" : 1,
+    "modelCalls" : 0,
+    "f1" : 0.9663,
+    "costUsd" : 0.0,
+    "latencyMs" : 22,
+    "error" : null,
+    "mismatches" : [ {
+      "field" : "buyer.address.city",
+      "expected" : "Lyon",
+      "actual" : null
+    }, {
+      "field" : "buyer.address.subdivision",
+      "expected" : "FR-69",
+      "actual" : null
+    }, {
+      "field" : "buyer.address.postalCode",
+      "expected" : "69002",
+      "actual" : null
+    } ],
+    "trace" : [ "no register match for 540146", "lines found by quantity x price = amount: 2", "1 validation error(s)" ]
+  }, {
+    "id" : "case-05",
+    "tags" : [ "scan", "multi-rate", "vat-s" ],
+    "status" : "INVALID",
+    "submissions" : 1,
+    "modelCalls" : 0,
+    "f1" : 0.4304,
+    "costUsd" : 0.0,
+    "latencyMs" : 4,
+    "error" : null,
+    "mismatches" : [ {
+      "field" : "number",
+      "expected" : "BSA 0829",
+      "actual" : null
+    }, {
+      "field" : "issueDate",
+      "expected" : "2026-09-21",
+      "actual" : null
+    }, {
+      "field" : "dueDate",
+      "expected" : "2026-10-21",
+      "actual" : null
+    }, {
+      "field" : "lines[1].description",
+      "expected" : "Pâine albă feliată 500 g",
+      "actual" : null
+    }, {
+      "field" : "lines[1].quantity",
+      "expected" : "42",
+      "actual" : null
+    }, {
+      "field" : "lines[1].unitCode",
+      "expected" : "H87",
+      "actual" : null
+    }, {
+      "field" : "lines[1].unitPrice",
+      "expected" : "6.50",
+      "actual" : null
+    }, {
+      "field" : "lines[1].netAmount",
+      "expected" : "273.00",
+      "actual" : null
+    }, {
+      "field" : "lines[1].vatCategory",
+      "expected" : "S",
+      "actual" : null
+    }, {
+      "field" : "lines[1].vatRate",
+      "expected" : "11",
+      "actual" : null
+    }, {
+      "field" : "lines[2].description",
+      "expected" : "Cozonac cu nucă 1 kg",
+      "actual" : null
+    }, {
+      "field" : "lines[2].quantity",
+      "expected" : "107",
+      "actual" : null
+    }, {
+      "field" : "lines[2].unitCode",
+      "expected" : "H87",
+      "actual" : null
+    }, {
+      "field" : "lines[2].unitPrice",
+      "expected" : "38.00",
+      "actual" : null
+    }, {
+      "field" : "lines[2].netAmount",
+      "expected" : "4066.00",
+      "actual" : null
+    }, {
+      "field" : "lines[2].vatCategory",
+      "expected" : "S",
+      "actual" : null
+    }, {
+      "field" : "lines[2].vatRate",
+      "expected" : "11",
+      "actual" : null
+    }, {
+      "field" : "lines[3].description",
+      "expected" : "Covrigi cu susan",
+      "actual" : null
+    }, {
+      "field" : "lines[3].quantity",
+      "expected" : "112",
+      "actual" : null
+    }, {
+      "field" : "lines[3].unitCode",
+      "expected" : "H87",
+      "actual" : null
+    }, {
+      "field" : "lines[3].unitPrice",
+      "expected" : "2.20",
+      "actual" : null
+    }, {
+      "field" : "lines[3].netAmount",
+      "expected" : "246.40",
+      "actual" : null
+    }, {
+      "field" : "lines[3].vatCategory",
+      "expected" : "S",
+      "actual" : null
+    }, {
+      "field" : "lines[3].vatRate",
+      "expected" : "11",
+      "actual" : null
+    }, {
+      "field" : "lines[4].description",
+      "expected" : "Ambalaj cadou carton",
+      "actual" : null
+    }, {
+      "field" : "lines[4].quantity",
+      "expected" : "32",
+      "actual" : null
+    }, {
+      "field" : "lines[4].unitCode",
+      "expected" : "H87",
+      "actual" : null
+    }, {
+      "field" : "lines[4].unitPrice",
+      "expected" : "4.00",
+      "actual" : null
+    }, {
+      "field" : "lines[4].netAmount",
+      "expected" : "128.00",
+      "actual" : null
+    }, {
+      "field" : "lines[4].vatCategory",
+      "expected" : "S",
+      "actual" : null
+    }, {
+      "field" : "lines[4].vatRate",
+      "expected" : "21",
+      "actual" : null
+    }, {
+      "field" : "vat[S 11].taxableAmount",
+      "expected" : "4585.40",
+      "actual" : null
+    }, {
+      "field" : "vat[S 11].taxAmount",
+      "expected" : "504.39",
+      "actual" : null
+    }, {
+      "field" : "vat[S 21].taxableAmount",
+      "expected" : "128.00",
+      "actual" : null
+    }, {
+      "field" : "vat[S 21].taxAmount",
+      "expected" : "26.88",
+      "actual" : null
+    }, {
+      "field" : "totals.lineExtension",
+      "expected" : "4713.40",
+      "actual" : "0.00"
+    }, {
+      "field" : "totals.taxExclusive",
+      "expected" : "4713.40",
+      "actual" : "0.00"
+    }, {
+      "field" : "totals.vatAmount",
+      "expected" : "531.27",
+      "actual" : "0.00"
+    }, {
+      "field" : "totals.taxInclusive",
+      "expected" : "5244.67",
+      "actual" : "0.00"
+    }, {
+      "field" : "totals.payable",
+      "expected" : "5244.67",
+      "actual" : "0.00"
+    } ],
+    "trace" : [ "no register match for 500058", "lines found by quantity x price = amount: 0", "4 validation error(s)" ]
+  }, {
+    "id" : "case-06",
+    "tags" : [ "email", "vat-o", "non-vat-seller" ],
+    "status" : "INVALID",
+    "submissions" : 1,
+    "modelCalls" : 0,
+    "f1" : 0.967,
+    "costUsd" : 0.0,
+    "latencyMs" : 6,
+    "error" : null,
+    "mismatches" : [ {
+      "field" : "buyer.vatId",
+      "expected" : null,
+      "actual" : "RO9100012615"
+    }, {
+      "field" : "buyer.companyId",
+      "expected" : "9100012615",
+      "actual" : "J05/2788/2018"
+    } ],
+    "trace" : [ "no register match for 900663", "lines found by quantity x price = amount: 3", "1 validation error(s)" ]
+  }, {
+    "id" : "case-07",
+    "tags" : [ "ro", "vat-ae" ],
+    "status" : "VALID",
+    "submissions" : 1,
+    "modelCalls" : 0,
+    "f1" : 0.9535,
+    "costUsd" : 0.0,
+    "latencyMs" : 6,
+    "error" : null,
+    "mismatches" : [ {
+      "field" : "lines[1].unitCode",
+      "expected" : "MTQ",
+      "actual" : "H87"
+    }, {
+      "field" : "lines[2].unitCode",
+      "expected" : "MTQ",
+      "actual" : "H87"
+    } ],
+    "trace" : [ "no register match for 720015", "lines found by quantity x price = amount: 2", "valid" ]
+  }, {
+    "id" : "case-08",
+    "tags" : [ "receipt", "foreign-currency", "vat-k", "eu-buyer" ],
+    "status" : "INVALID",
+    "submissions" : 1,
+    "modelCalls" : 0,
+    "f1" : 0.9663,
+    "costUsd" : 0.0,
+    "latencyMs" : 5,
+    "error" : null,
+    "mismatches" : [ {
+      "field" : "buyer.address.city",
+      "expected" : "Győr",
+      "actual" : null
+    }, {
+      "field" : "buyer.address.subdivision",
+      "expected" : "HU-GS",
+      "actual" : null
+    }, {
+      "field" : "buyer.address.postalCode",
+      "expected" : "9027",
+      "actual" : null
+    } ],
+    "trace" : [ "no register match for 800025", "lines found by quantity x price = amount: 2", "1 validation error(s)" ]
+  }, {
+    "id" : "case-09",
+    "tags" : [ "en", "foreign-currency", "vat-k", "bucharest", "eu-buyer" ],
+    "status" : "INVALID",
+    "submissions" : 1,
+    "modelCalls" : 0,
+    "f1" : 0.9663,
+    "costUsd" : 0.0,
+    "latencyMs" : 5,
+    "error" : null,
+    "mismatches" : [ {
+      "field" : "buyer.address.city",
+      "expected" : "Stuttgart",
+      "actual" : null
+    }, {
+      "field" : "buyer.address.subdivision",
+      "expected" : "DE-BW",
+      "actual" : null
+    }, {
+      "field" : "buyer.address.postalCode",
+      "expected" : "70565",
+      "actual" : null
+    } ],
+    "trace" : [ "no register match for 011013", "lines found by quantity x price = amount: 2", "1 validation error(s)" ]
+  }, {
+    "id" : "case-10",
+    "tags" : [ "bilingual", "multi-rate", "vat-ae", "vat-s" ],
+    "status" : "VALID",
+    "submissions" : 1,
+    "modelCalls" : 0,
+    "f1" : 1.0,
+    "costUsd" : 0.0,
+    "latencyMs" : 5,
+    "error" : null,
+    "mismatches" : [ ],
+    "trace" : [ "no register match for 920001", "lines found by quantity x price = amount: 3", "valid" ]
+  }, {
+    "id" : "case-11",
+    "tags" : [ "ro", "pdf", "vat-s" ],
+    "status" : "VALID",
+    "submissions" : 1,
+    "modelCalls" : 0,
+    "f1" : 0.9643,
+    "costUsd" : 0.0,
+    "latencyMs" : 7,
+    "error" : null,
+    "mismatches" : [ {
+      "field" : "lines[3].unitCode",
+      "expected" : "C62",
+      "actual" : "H87"
+    }, {
+      "field" : "lines[4].unitCode",
+      "expected" : "MTR",
+      "actual" : "H87"
+    } ],
+    "trace" : [ "no register match for 410167", "lines found by quantity x price = amount: 4", "valid" ]
+  }, {
+    "id" : "case-12",
+    "tags" : [ "pipes", "vat-o", "non-vat-seller" ],
+    "status" : "INVALID",
+    "submissions" : 1,
+    "modelCalls" : 0,
+    "f1" : 0.9367,
+    "costUsd" : 0.0,
+    "latencyMs" : 3,
+    "error" : null,
+    "mismatches" : [ {
+      "field" : "buyer.vatId",
+      "expected" : null,
+      "actual" : "RO9100008835"
+    }, {
+      "field" : "buyer.companyId",
+      "expected" : "9100008835",
+      "actual" : "J17/1456/2010"
+    }, {
+      "field" : "lines[1].unitCode",
+      "expected" : "C62",
+      "actual" : "H87"
+    } ],
+    "trace" : [ "no register match for 300171", "lines found by quantity x price = amount: 2", "1 validation error(s)" ]
+  }, {
+    "id" : "case-13",
+    "tags" : [ "bilingual", "foreign-currency", "vat-s", "bucharest" ],
+    "status" : "VALID",
+    "submissions" : 1,
+    "modelCalls" : 0,
+    "f1" : 1.0,
+    "costUsd" : 0.0,
+    "latencyMs" : 4,
+    "error" : null,
+    "mismatches" : [ ],
+    "trace" : [ "no register match for 030823", "lines found by quantity x price = amount: 2", "valid" ]
+  }, {
+    "id" : "case-14",
+    "tags" : [ "email", "vat-s", "bucharest" ],
+    "status" : "VALID",
+    "submissions" : 1,
+    "modelCalls" : 0,
+    "f1" : 0.9796,
+    "costUsd" : 0.0,
+    "latencyMs" : 4,
+    "error" : null,
+    "mismatches" : [ {
+      "field" : "lines[2].description",
+      "expected" : "Cozonac cu nucă 1 kg",
+      "actual" : "Cozonac cu nucă 1"
+    } ],
+    "trace" : [ "no register match for 500058", "lines found by quantity x price = amount: 3", "valid" ]
+  }, {
+    "id" : "case-15",
+    "tags" : [ "scan", "vat-s" ],
+    "status" : "INVALID",
+    "submissions" : 1,
+    "modelCalls" : 0,
+    "f1" : 0.4186,
+    "costUsd" : 0.0,
+    "latencyMs" : 2,
+    "error" : null,
+    "mismatches" : [ {
+      "field" : "number",
+      "expected" : "CAB 0794",
+      "actual" : null
+    }, {
+      "field" : "issueDate",
+      "expected" : "2026-11-08",
+      "actual" : null
+    }, {
+      "field" : "dueDate",
+      "expected" : "2026-12-08",
+      "actual" : null
+    }, {
+      "field" : "lines[1].description",
+      "expected" : "Cărămidă Porotherm 25 N+F",
+      "actual" : null
+    }, {
+      "field" : "lines[1].quantity",
+      "expected" : "104",
+      "actual" : null
+    }, {
+      "field" : "lines[1].unitCode",
+      "expected" : "H87",
+      "actual" : null
+    }, {
+      "field" : "lines[1].unitPrice",
+      "expected" : "7.85",
+      "actual" : null
+    }, {
+      "field" : "lines[1].netAmount",
+      "expected" : "816.40",
+      "actual" : null
+    }, {
+      "field" : "lines[1].vatCategory",
+      "expected" : "S",
+      "actual" : null
+    }, {
+      "field" : "lines[1].vatRate",
+      "expected" : "21",
+      "actual" : null
+    }, {
+      "field" : "lines[2].description",
+      "expected" : "Ciment Portland 40 kg",
+      "actual" : null
+    }, {
+      "field" : "lines[2].quantity",
+      "expected" : "14",
+      "actual" : null
+    }, {
+      "field" : "lines[2].unitCode",
+      "expected" : "H87",
+      "actual" : null
+    }, {
+      "field" : "lines[2].unitPrice",
+      "expected" : "32.50",
+      "actual" : null
+    }, {
+      "field" : "lines[2].netAmount",
+      "expected" : "455.00",
+      "actual" : null
+    }, {
+      "field" : "lines[2].vatCategory",
+      "expected" : "S",
+      "actual" : null
+    }, {
+      "field" : "lines[2].vatRate",
+      "expected" : "21",
+      "actual" : null
+    }, {
+      "field" : "lines[3].description",
+      "expected" : "Mortar adeziv 25 kg",
+      "actual" : null
+    }, {
+      "field" : "lines[3].quantity",
+      "expected" : "88",
+      "actual" : null
+    }, {
+      "field" : "lines[3].unitCode",
+      "expected" : "H87",
+      "actual" : null
+    }, {
+      "field" : "lines[3].unitPrice",
+      "expected" : "41.20",
+      "actual" : null
+    }, {
+      "field" : "lines[3].netAmount",
+      "expected" : "3625.60",
+      "actual" : null
+    }, {
+      "field" : "lines[3].vatCategory",
+      "expected" : "S",
+      "actual" : null
+    }, {
+      "field" : "lines[3].vatRate",
+      "expected" : "21",
+      "actual" : null
+    }, {
+      "field" : "lines[4].description",
+      "expected" : "Plasă sudată 2x3 m",
+      "actual" : null
+    }, {
+      "field" : "lines[4].quantity",
+      "expected" : "79",
+      "actual" : null
+    }, {
+      "field" : "lines[4].unitCode",
+      "expected" : "H87",
+      "actual" : null
+    }, {
+      "field" : "lines[4].unitPrice",
+      "expected" : "89.00",
+      "actual" : null
+    }, {
+      "field" : "lines[4].netAmount",
+      "expected" : "7031.00",
+      "actual" : null
+    }, {
+      "field" : "lines[4].vatCategory",
+      "expected" : "S",
+      "actual" : null
+    }, {
+      "field" : "lines[4].vatRate",
+      "expected" : "21",
+      "actual" : null
+    }, {
+      "field" : "lines[5].description",
+      "expected" : "Transport materiale pe șantier",
+      "actual" : null
+    }, {
+      "field" : "lines[5].quantity",
+      "expected" : "2",
+      "actual" : null
+    }, {
+      "field" : "lines[5].unitCode",
+      "expected" : "C62",
+      "actual" : null
+    }, {
+      "field" : "lines[5].unitPrice",
+      "expected" : "350.00",
+      "actual" : null
+    }, {
+      "field" : "lines[5].netAmount",
+      "expected" : "700.00",
+      "actual" : null
+    }, {
+      "field" : "lines[5].vatCategory",
+      "expected" : "S",
+      "actual" : null
+    }, {
+      "field" : "lines[5].vatRate",
+      "expected" : "21",
+      "actual" : null
+    }, {
+      "field" : "vat[S 21].taxableAmount",
+      "expected" : "12628.00",
+      "actual" : null
+    }, {
+      "field" : "vat[S 21].taxAmount",
+      "expected" : "2651.88",
+      "actual" : null
+    }, {
+      "field" : "totals.lineExtension",
+      "expected" : "12628.00",
+      "actual" : "0.00"
+    }, {
+      "field" : "totals.taxExclusive",
+      "expected" : "12628.00",
+      "actual" : "0.00"
+    }, {
+      "field" : "totals.vatAmount",
+      "expected" : "2651.88",
+      "actual" : "0.00"
+    }, {
+      "field" : "totals.taxInclusive",
+      "expected" : "15279.88",
+      "actual" : "0.00"
+    }, {
+      "field" : "totals.payable",
+      "expected" : "15279.88",
+      "actual" : "0.00"
+    } ],
+    "trace" : [ "no register match for 700545", "lines found by quantity x price = amount: 0", "4 validation error(s)" ]
+  }, {
+    "id" : "case-16",
+    "tags" : [ "scan", "vat-s" ],
+    "status" : "INVALID",
+    "submissions" : 1,
+    "modelCalls" : 0,
+    "f1" : 0.4557,
+    "costUsd" : 0.0,
+    "latencyMs" : 2,
+    "error" : null,
+    "mismatches" : [ {
+      "field" : "number",
+      "expected" : "LVA-2026-0552",
+      "actual" : null
+    }, {
+      "field" : "issueDate",
+      "expected" : "2026-11-04",
+      "actual" : null
+    }, {
+      "field" : "dueDate",
+      "expected" : "2026-11-19",
+      "actual" : null
+    }, {
+      "field" : "lines[1].description",
+      "expected" : "Mere Ionatan, calibru 65+",
+      "actual" : null
+    }, {
+      "field" : "lines[1].quantity",
+      "expected" : "335",
+      "actual" : null
+    }, {
+      "field" : "lines[1].unitCode",
+      "expected" : "KGM",
+      "actual" : null
+    }, {
+      "field" : "lines[1].unitPrice",
+      "expected" : "3.60",
+      "actual" : null
+    }, {
+      "field" : "lines[1].netAmount",
+      "expected" : "1206.00",
+      "actual" : null
+    }, {
+      "field" : "lines[1].vatCategory",
+      "expected" : "S",
+      "actual" : null
+    }, {
+      "field" : "lines[1].vatRate",
+      "expected" : "11",
+      "actual" : null
+    }, {
+      "field" : "lines[2].description",
+      "expected" : "Pere Williams",
+      "actual" : null
+    }, {
+      "field" : "lines[2].quantity",
+      "expected" : "157",
+      "actual" : null
+    }, {
+      "field" : "lines[2].unitCode",
+      "expected" : "KGM",
+      "actual" : null
+    }, {
+      "field" : "lines[2].unitPrice",
+      "expected" : "5.40",
+      "actual" : null
+    }, {
+      "field" : "lines[2].netAmount",
+      "expected" : "847.80",
+      "actual" : null
+    }, {
+      "field" : "lines[2].vatCategory",
+      "expected" : "S",
+      "actual" : null
+    }, {
+      "field" : "lines[2].vatRate",
+      "expected" : "11",
+      "actual" : null
+    }, {
+      "field" : "lines[3].description",
+      "expected" : "Prune uscate ambalate 500 g",
+      "actual" : null
+    }, {
+      "field" : "lines[3].quantity",
+      "expected" : "75",
+      "actual" : null
+    }, {
+      "field" : "lines[3].unitCode",
+      "expected" : "H87",
+      "actual" : null
+    }, {
+      "field" : "lines[3].unitPrice",
+      "expected" : "12.50",
+      "actual" : null
+    }, {
+      "field" : "lines[3].netAmount",
+      "expected" : "937.50",
+      "actual" : null
+    }, {
+      "field" : "lines[3].vatCategory",
+      "expected" : "S",
+      "actual" : null
+    }, {
+      "field" : "lines[3].vatRate",
+      "expected" : "11",
+      "actual" : null
+    }, {
+      "field" : "lines[4].description",
+      "expected" : "Suc de mere natural 3 l",
+      "actual" : null
+    }, {
+      "field" : "lines[4].quantity",
+      "expected" : "53",
+      "actual" : null
+    }, {
+      "field" : "lines[4].unitCode",
+      "expected" : "H87",
+      "actual" : null
+    }, {
+      "field" : "lines[4].unitPrice",
+      "expected" : "24.90",
+      "actual" : null
+    }, {
+      "field" : "lines[4].netAmount",
+      "expected" : "1319.70",
+      "actual" : null
+    }, {
+      "field" : "lines[4].vatCategory",
+      "expected" : "S",
+      "actual" : null
+    }, {
+      "field" : "lines[4].vatRate",
+      "expected" : "11",
+      "actual" : null
+    }, {
+      "field" : "vat[S 11].taxableAmount",
+      "expected" : "4311.00",
+      "actual" : null
+    }, {
+      "field" : "vat[S 11].taxAmount",
+      "expected" : "474.21",
+      "actual" : null
+    }, {
+      "field" : "totals.lineExtension",
+      "expected" : "4311.00",
+      "actual" : "0.00"
+    }, {
+      "field" : "totals.taxExclusive",
+      "expected" : "4311.00",
+      "actual" : "0.00"
+    }, {
+      "field" : "totals.vatAmount",
+      "expected" : "474.21",
+      "actual" : "0.00"
+    }, {
+      "field" : "totals.taxInclusive",
+      "expected" : "4785.21",
+      "actual" : "0.00"
+    }, {
+      "field" : "totals.payable",
+      "expected" : "4785.21",
+      "actual" : "0.00"
+    } ],
+    "trace" : [ "no register match for 400620", "lines found by quantity x price = amount: 0", "4 validation error(s)" ]
+  }, {
+    "id" : "case-17",
+    "tags" : [ "pipes", "vat-s", "bucharest" ],
+    "status" : "VALID",
+    "submissions" : 1,
+    "modelCalls" : 0,
+    "f1" : 0.7416,
+    "costUsd" : 0.0,
+    "latencyMs" : 4,
+    "error" : null,
+    "mismatches" : [ {
+      "field" : "lines[1].unitCode",
+      "expected" : "MTR",
+      "actual" : "H87"
+    }, {
+      "field" : "lines[1].vatCategory",
+      "expected" : "S",
+      "actual" : "K"
+    }, {
+      "field" : "lines[1].vatRate",
+      "expected" : "21",
+      "actual" : "0"
+    }, {
+      "field" : "lines[2].unitCode",
+      "expected" : "MTR",
+      "actual" : "H87"
+    }, {
+      "field" : "vat[S 21].taxableAmount",
+      "expected" : "6653.85",
+      "actual" : "3044.25"
+    }, {
+      "field" : "vat[S 21].taxAmount",
+      "expected" : "1397.31",
+      "actual" : "639.29"
+    }, {
+      "field" : "totals.vatAmount",
+      "expected" : "1397.31",
+      "actual" : "639.29"
+    }, {
+      "field" : "totals.taxInclusive",
+      "expected" : "8051.16",
+      "actual" : "7293.14"
+    }, {
+      "field" : "totals.payable",
+      "expected" : "8051.16",
+      "actual" : "7293.14"
+    }, {
+      "field" : "delivery.date",
+      "expected" : null,
+      "actual" : "2026-09-17"
+    }, {
+      "field" : "delivery.countryCode",
+      "expected" : null,
+      "actual" : "RO"
+    }, {
+      "field" : "vat[K 0].taxableAmount",
+      "expected" : null,
+      "actual" : "3609.60"
+    }, {
+      "field" : "vat[K 0].taxAmount",
+      "expected" : null,
+      "actual" : "0.00"
+    }, {
+      "field" : "vat[K 0].exemptionReasonCode",
+      "expected" : null,
+      "actual" : "VATEX-EU-IC"
+    } ],
+    "trace" : [ "no register match for 540146", "lines found by quantity x price = amount: 2", "valid" ]
+  }, {
+    "id" : "case-18",
+    "tags" : [ "bilingual", "foreign-currency", "vat-k", "eu-buyer" ],
+    "status" : "INVALID",
+    "submissions" : 1,
+    "modelCalls" : 0,
+    "f1" : 0.9663,
+    "costUsd" : 0.0,
+    "latencyMs" : 3,
+    "error" : null,
+    "mismatches" : [ {
+      "field" : "buyer.address.city",
+      "expected" : "Lyon",
+      "actual" : null
+    }, {
+      "field" : "buyer.address.subdivision",
+      "expected" : "FR-69",
+      "actual" : null
+    }, {
+      "field" : "buyer.address.postalCode",
+      "expected" : "69002",
+      "actual" : null
+    } ],
+    "trace" : [ "no register match for 720015", "lines found by quantity x price = amount: 2", "1 validation error(s)" ]
+  }, {
+    "id" : "case-19",
+    "tags" : [ "email", "vat-s", "bucharest" ],
+    "status" : "VALID",
+    "submissions" : 1,
+    "modelCalls" : 0,
+    "f1" : 0.5243,
+    "costUsd" : 0.0,
+    "latencyMs" : 4,
+    "error" : null,
+    "mismatches" : [ {
+      "field" : "lines[1].description",
+      "expected" : "Dezvoltare software",
+      "actual" : "Vă transmitem factura nr. ARC-INV-0868 din 2 noiembrie 2026, emisă de Soft Arcadia Labs S.R.L. (CIF RO9100010240, Reg. Com. J40/8890/2020, Str. Buzești nr. 71, et."
+    }, {
+      "field" : "lines[1].quantity",
+      "expected" : "61",
+      "actual" : "4"
+    }, {
+      "field" : "lines[1].unitCode",
+      "expected" : "HUR",
+      "actual" : "H87"
+    }, {
+      "field" : "lines[1].unitPrice",
+      "expected" : "220.00",
+      "actual" : "1"
+    }, {
+      "field" : "lines[1].netAmount",
+      "expected" : "13420.00",
+      "actual" : "4.00"
+    }, {
+      "field" : "lines[2].description",
+      "expected" : "Licență Arcadia CRM – abonament lunar",
+      "actual" : "Dezvoltare software"
+    }, {
+      "field" : "lines[2].quantity",
+      "expected" : "3",
+      "actual" : "61"
+    }, {
+      "field" : "lines[2].unitCode",
+      "expected" : "MON",
+      "actual" : "HUR"
+    }, {
+      "field" : "lines[2].unitPrice",
+      "expected" : "590.00",
+      "actual" : "220.00"
+    }, {
+      "field" : "lines[2].netAmount",
+      "expected" : "1770.00",
+      "actual" : "13420.00"
+    }, {
+      "field" : "lines[3].description",
+      "expected" : "Mentenanță aplicație",
+      "actual" : "Licență Arcadia CRM – abonament lunar"
+    }, {
+      "field" : "lines[3].quantity",
+      "expected" : "1",
+      "actual" : "3"
+    }, {
+      "field" : "lines[3].unitPrice",
+      "expected" : "1200.00",
+      "actual" : "590.00"
+    }, {
+      "field" : "lines[3].netAmount",
+      "expected" : "1200.00",
+      "actual" : "1770.00"
+    }, {
+      "field" : "vat[S 21].taxableAmount",
+      "expected" : "16390.00",
+      "actual" : "16394.00"
+    }, {
+      "field" : "vat[S 21].taxAmount",
+      "expected" : "3441.90",
+      "actual" : "3442.74"
+    }, {
+      "field" : "totals.lineExtension",
+      "expected" : "16390.00",
+      "actual" : "16394.00"
+    }, {
+      "field" : "totals.taxExclusive",
+      "expected" : "16390.00",
+      "actual" : "16394.00"
+    }, {
+      "field" : "totals.vatAmount",
+      "expected" : "3441.90",
+      "actual" : "3442.74"
+    }, {
+      "field" : "totals.taxInclusive",
+      "expected" : "19831.90",
+      "actual" : "19836.74"
+    }, {
+      "field" : "totals.payable",
+      "expected" : "19831.90",
+      "actual" : "19836.74"
+    }, {
+      "field" : "lines[4].description",
+      "expected" : null,
+      "actual" : "Mentenanță aplicație"
+    }, {
+      "field" : "lines[4].quantity",
+      "expected" : null,
+      "actual" : "1"
+    }, {
+      "field" : "lines[4].unitCode",
+      "expected" : null,
+      "actual" : "MON"
+    }, {
+      "field" : "lines[4].unitPrice",
+      "expected" : null,
+      "actual" : "1200.00"
+    }, {
+      "field" : "lines[4].netAmount",
+      "expected" : null,
+      "actual" : "1200.00"
+    }, {
+      "field" : "lines[4].vatCategory",
+      "expected" : null,
+      "actual" : "S"
+    }, {
+      "field" : "lines[4].vatRate",
+      "expected" : null,
+      "actual" : "21"
+    } ],
+    "trace" : [ "no register match for 011013", "lines found by quantity x price = amount: 4", "valid" ]
+  }, {
+    "id" : "case-20",
+    "tags" : [ "scan", "vat-s" ],
+    "status" : "INVALID",
+    "submissions" : 1,
+    "modelCalls" : 0,
+    "f1" : 0.5538,
+    "costUsd" : 0.0,
+    "latencyMs" : 2,
+    "error" : null,
+    "mismatches" : [ {
+      "field" : "number",
+      "expected" : "LDT-0117",
+      "actual" : null
+    }, {
+      "field" : "issueDate",
+      "expected" : "2026-10-08",
+      "actual" : null
+    }, {
+      "field" : "dueDate",
+      "expected" : "2026-11-07",
+      "actual" : null
+    }, {
+      "field" : "lines[1].description",
+      "expected" : "Transport marfă Galați – București",
+      "actual" : null
+    }, {
+      "field" : "lines[1].quantity",
+      "expected" : "2",
+      "actual" : null
+    }, {
+      "field" : "lines[1].unitCode",
+      "expected" : "C62",
+      "actual" : null
+    }, {
+      "field" : "lines[1].unitPrice",
+      "expected" : "2400.00",
+      "actual" : null
+    }, {
+      "field" : "lines[1].netAmount",
+      "expected" : "4800.00",
+      "actual" : null
+    }, {
+      "field" : "lines[1].vatCategory",
+      "expected" : "S",
+      "actual" : null
+    }, {
+      "field" : "lines[1].vatRate",
+      "expected" : "21",
+      "actual" : null
+    }, {
+      "field" : "lines[2].description",
+      "expected" : "Manipulare paleți",
+      "actual" : null
+    }, {
+      "field" : "lines[2].quantity",
+      "expected" : "67",
+      "actual" : null
+    }, {
+      "field" : "lines[2].unitCode",
+      "expected" : "H87",
+      "actual" : null
+    }, {
+      "field" : "lines[2].unitPrice",
+      "expected" : "35.00",
+      "actual" : null
+    }, {
+      "field" : "lines[2].netAmount",
+      "expected" : "2345.00",
+      "actual" : null
+    }, {
+      "field" : "lines[2].vatCategory",
+      "expected" : "S",
+      "actual" : null
+    }, {
+      "field" : "lines[2].vatRate",
+      "expected" : "21",
+      "actual" : null
+    }, {
+      "field" : "vat[S 21].taxableAmount",
+      "expected" : "7145.00",
+      "actual" : null
+    }, {
+      "field" : "vat[S 21].taxAmount",
+      "expected" : "1500.45",
+      "actual" : null
+    }, {
+      "field" : "totals.lineExtension",
+      "expected" : "7145.00",
+      "actual" : "0.00"
+    }, {
+      "field" : "totals.taxExclusive",
+      "expected" : "7145.00",
+      "actual" : "0.00"
+    }, {
+      "field" : "totals.vatAmount",
+      "expected" : "1500.45",
+      "actual" : "0.00"
+    }, {
+      "field" : "totals.taxInclusive",
+      "expected" : "8645.45",
+      "actual" : "0.00"
+    }, {
+      "field" : "totals.payable",
+      "expected" : "8645.45",
+      "actual" : "0.00"
+    } ],
+    "trace" : [ "no register match for 800025", "lines found by quantity x price = amount: 0", "4 validation error(s)" ]
+  }, {
+    "id" : "case-21",
+    "tags" : [ "en", "pdf", "foreign-currency", "vat-s" ],
+    "status" : "VALID",
+    "submissions" : 1,
+    "modelCalls" : 0,
+    "f1" : 1.0,
+    "costUsd" : 0.0,
+    "latencyMs" : 3,
+    "error" : null,
+    "mismatches" : [ ],
+    "trace" : [ "no register match for 410167", "lines found by quantity x price = amount: 2", "valid" ]
+  }, {
+    "id" : "case-22",
+    "tags" : [ "scan", "multi-rate", "vat-ae", "vat-s" ],
+    "status" : "INVALID",
+    "submissions" : 1,
+    "modelCalls" : 0,
+    "f1" : 0.48,
+    "costUsd" : 0.0,
+    "latencyMs" : 2,
+    "error" : null,
+    "mismatches" : [ {
+      "field" : "number",
+      "expected" : "FCB 0178",
+      "actual" : null
+    }, {
+      "field" : "issueDate",
+      "expected" : "2026-10-23",
+      "actual" : null
+    }, {
+      "field" : "dueDate",
+      "expected" : "2026-11-07",
+      "actual" : null
+    }, {
+      "field" : "lines[1].description",
+      "expected" : "Grâu panificație",
+      "actual" : null
+    }, {
+      "field" : "lines[1].quantity",
+      "expected" : "21",
+      "actual" : null
+    }, {
+      "field" : "lines[1].unitCode",
+      "expected" : "TNE",
+      "actual" : null
+    }, {
+      "field" : "lines[1].unitPrice",
+      "expected" : "1180.00",
+      "actual" : null
+    }, {
+      "field" : "lines[1].netAmount",
+      "expected" : "24780.00",
+      "actual" : null
+    }, {
+      "field" : "lines[1].vatCategory",
+      "expected" : "AE",
+      "actual" : null
+    }, {
+      "field" : "lines[1].vatRate",
+      "expected" : "0",
+      "actual" : null
+    }, {
+      "field" : "lines[2].description",
+      "expected" : "Porumb boabe",
+      "actual" : null
+    }, {
+      "field" : "lines[2].quantity",
+      "expected" : "5.5",
+      "actual" : null
+    }, {
+      "field" : "lines[2].unitCode",
+      "expected" : "TNE",
+      "actual" : null
+    }, {
+      "field" : "lines[2].unitPrice",
+      "expected" : "960.00",
+      "actual" : null
+    }, {
+      "field" : "lines[2].netAmount",
+      "expected" : "5280.00",
+      "actual" : null
+    }, {
+      "field" : "lines[2].vatCategory",
+      "expected" : "AE",
+      "actual" : null
+    }, {
+      "field" : "lines[2].vatRate",
+      "expected" : "0",
+      "actual" : null
+    }, {
+      "field" : "lines[3].description",
+      "expected" : "Semințe floarea-soarelui",
+      "actual" : null
+    }, {
+      "field" : "lines[3].quantity",
+      "expected" : "349",
+      "actual" : null
+    }, {
+      "field" : "lines[3].unitCode",
+      "expected" : "KGM",
+      "actual" : null
+    }, {
+      "field" : "lines[3].unitPrice",
+      "expected" : "4.20",
+      "actual" : null
+    }, {
+      "field" : "lines[3].netAmount",
+      "expected" : "1465.80",
+      "actual" : null
+    }, {
+      "field" : "lines[3].vatCategory",
+      "expected" : "S",
+      "actual" : null
+    }, {
+      "field" : "lines[3].vatRate",
+      "expected" : "11",
+      "actual" : null
+    }, {
+      "field" : "vat[AE 0].taxableAmount",
+      "expected" : "30060.00",
+      "actual" : null
+    }, {
+      "field" : "vat[AE 0].taxAmount",
+      "expected" : "0.00",
+      "actual" : null
+    }, {
+      "field" : "vat[AE 0].exemptionReasonCode",
+      "expected" : "VATEX-EU-AE",
+      "actual" : null
+    }, {
+      "field" : "vat[S 11].taxableAmount",
+      "expected" : "1465.80",
+      "actual" : null
+    }, {
+      "field" : "vat[S 11].taxAmount",
+      "expected" : "161.24",
+      "actual" : null
+    }, {
+      "field" : "totals.lineExtension",
+      "expected" : "31525.80",
+      "actual" : "0.00"
+    }, {
+      "field" : "totals.taxExclusive",
+      "expected" : "31525.80",
+      "actual" : "0.00"
+    }, {
+      "field" : "totals.vatAmount",
+      "expected" : "161.24",
+      "actual" : "0.00"
+    }, {
+      "field" : "totals.taxInclusive",
+      "expected" : "31687.04",
+      "actual" : "0.00"
+    }, {
+      "field" : "totals.payable",
+      "expected" : "31687.04",
+      "actual" : "0.00"
+    } ],
+    "trace" : [ "no register match for 920001", "lines found by quantity x price = amount: 0", "4 validation error(s)" ]
+  }, {
+    "id" : "case-23",
+    "tags" : [ "ro", "vat-o", "non-vat-seller" ],
+    "status" : "INVALID",
+    "submissions" : 1,
+    "modelCalls" : 0,
+    "f1" : 0.9011,
+    "costUsd" : 0.0,
+    "latencyMs" : 3,
+    "error" : null,
+    "mismatches" : [ {
+      "field" : "buyer.vatId",
+      "expected" : null,
+      "actual" : "RO9100007660"
+    }, {
+      "field" : "buyer.companyId",
+      "expected" : "9100007660",
+      "actual" : "J33/640/2013"
+    }, {
+      "field" : "lines[1].unitCode",
+      "expected" : "MON",
+      "actual" : "H87"
+    }, {
+      "field" : "lines[2].unitCode",
+      "expected" : "C62",
+      "actual" : "H87"
+    }, {
+      "field" : "lines[3].unitCode",
+      "expected" : "HUR",
+      "actual" : "H87"
+    } ],
+    "trace" : [ "no register match for 900663", "lines found by quantity x price = amount: 3", "1 validation error(s)" ]
+  }, {
+    "id" : "case-24",
+    "tags" : [ "receipt", "vat-s", "bucharest" ],
+    "status" : "VALID",
+    "submissions" : 1,
+    "modelCalls" : 0,
+    "f1" : 1.0,
+    "costUsd" : 0.0,
+    "latencyMs" : 3,
+    "error" : null,
+    "mismatches" : [ ],
+    "trace" : [ "no register match for 030823", "lines found by quantity x price = amount: 3", "valid" ]
+  }, {
+    "id" : "case-25",
+    "tags" : [ "bilingual", "vat-s", "bucharest" ],
+    "status" : "VALID",
+    "submissions" : 1,
+    "modelCalls" : 0,
+    "f1" : 0.9524,
+    "costUsd" : 0.0,
+    "latencyMs" : 3,
+    "error" : null,
+    "mismatches" : [ {
+      "field" : "lines[2].description",
+      "expected" : "Ciment Portland 40 kg",
+      "actual" : "Ciment Portland 40"
+    }, {
+      "field" : "lines[3].description",
+      "expected" : "Mortar adeziv 25 kg",
+      "actual" : "Mortar adeziv 25"
+    }, {
+      "field" : "lines[4].description",
+      "expected" : "Plasă sudată 2x3 m",
+      "actual" : "Plasă sudată 2x3"
+    } ],
+    "trace" : [ "no register match for 700545", "lines found by quantity x price = amount: 5", "valid" ]
+  } ]
+}

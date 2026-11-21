@@ -1,0 +1,83 @@
+{
+  "number" : "ESV-0545",
+  "issueDate" : "2026-10-29",
+  "dueDate" : "2026-11-13",
+  "typeCode" : "380",
+  "currency" : "RON",
+  "taxCurrency" : null,
+  "seller" : {
+    "name" : "Energo Solar Vest S.R.L.",
+    "vatId" : "RO9100012615",
+    "companyId" : "J05/2788/2018",
+    "address" : {
+      "street" : "Str. Republicii nr. 28",
+      "city" : "Oradea",
+      "subdivision" : "RO-BH",
+      "postalCode" : "410167",
+      "countryCode" : "RO"
+    }
+  },
+  "buyer" : {
+    "name" : "Livada Verde Agro S.R.L.",
+    "vatId" : "RO9100001233",
+    "companyId" : "J12/1187/2016",
+    "address" : {
+      "street" : "Str. Fabricii nr. 12",
+      "city" : "Cluj-Napoca",
+      "subdivision" : "RO-CJ",
+      "postalCode" : "400620",
+      "countryCode" : "RO"
+    }
+  },
+  "lines" : [ {
+    "description" : "Panou fotovoltaic 450 W",
+    "quantity" : 52,
+    "unitCode" : "H87",
+    "unitPrice" : 690.00,
+    "netAmount" : 35880.00,
+    "vatCategory" : "S",
+    "vatRate" : 21
+  }, {
+    "description" : "Invertor hibrid 10 kW",
+    "quantity" : 15,
+    "unitCode" : "H87",
+    "unitPrice" : 6900.00,
+    "netAmount" : 103500.00,
+    "vatCategory" : "S",
+    "vatRate" : 21
+  }, {
+    "description" : "Montaj sistem fotovoltaic",
+    "quantity" : 2,
+    "unitCode" : "C62",
+    "unitPrice" : 4800.00,
+    "netAmount" : 9600.00,
+    "vatCategory" : "S",
+    "vatRate" : 21
+  }, {
+    "description" : "Cablu solar 6 mm²",
+    "quantity" : 26,
+    "unitCode" : "MTR",
+    "unitPrice" : 7.90,
+    "netAmount" : 205.40,
+    "vatCategory" : "S",
+    "vatRate" : 21
+  } ],
+  "vatBreakdown" : [ {
+    "category" : "S",
+    "rate" : 21,
+    "taxableAmount" : 149185.40,
+    "taxAmount" : 31328.93,
+    "exemptionReasonCode" : null,
+    "exemptionReason" : null
+  } ],
+  "totals" : {
+    "lineExtension" : 149185.40,
+    "taxExclusive" : 149185.40,
+    "vatAmount" : 31328.93,
+    "taxInclusive" : 180514.33,
+    "payable" : 180514.33,
+    "vatAmountTaxCurrency" : null
+  },
+  "note" : null,
+  "delivery" : null
+}

@@ -1,0 +1,70 @@
+{
+  "number" : "TM-EXP-0283",
+  "issueDate" : "2026-10-29",
+  "dueDate" : "2026-11-13",
+  "typeCode" : "380",
+  "currency" : "EUR",
+  "taxCurrency" : "RON",
+  "seller" : {
+    "name" : "Țesătoria Mureșeană S.A.",
+    "vatId" : "RO9100004957",
+    "companyId" : "J26/77/1998",
+    "address" : {
+      "street" : "Str. Gheorghe Doja nr. 156",
+      "city" : "Târgu Mureș",
+      "subdivision" : "RO-MS",
+      "postalCode" : "540146",
+      "countryCode" : "RO"
+    }
+  },
+  "buyer" : {
+    "name" : "Atelier Lumière SARL",
+    "vatId" : "FR99999000111",
+    "companyId" : null,
+    "address" : {
+      "street" : "12 rue de la Charité",
+      "city" : "Lyon",
+      "subdivision" : "FR-69",
+      "postalCode" : "69002",
+      "countryCode" : "FR"
+    }
+  },
+  "lines" : [ {
+    "description" : "Linen fabric 100%, 150 cm / Țesătură in",
+    "quantity" : 55,
+    "unitCode" : "MTR",
+    "unitPrice" : 7.60,
+    "netAmount" : 418.00,
+    "vatCategory" : "K",
+    "vatRate" : 0
+  }, {
+    "description" : "Organic cotton canvas / Pânză bumbac",
+    "quantity" : 244,
+    "unitCode" : "MTR",
+    "unitPrice" : 4.95,
+    "netAmount" : 1207.80,
+    "vatCategory" : "K",
+    "vatRate" : 0
+  } ],
+  "vatBreakdown" : [ {
+    "category" : "K",
+    "rate" : 0,
+    "taxableAmount" : 1625.80,
+    "taxAmount" : 0.00,
+    "exemptionReasonCode" : "VATEX-EU-IC",
+    "exemptionReason" : "Livrare intracomunitară scutită conform art. 294 alin. (2) lit. a) Cod fiscal"
+  } ],
+  "totals" : {
+    "lineExtension" : 1625.80,
+    "taxExclusive" : 1625.80,
+    "vatAmount" : 0.00,
+    "taxInclusive" : 1625.80,
+    "payable" : 1625.80,
+    "vatAmountTaxCurrency" : 0.00
+  },
+  "note" : null,
+  "delivery" : {
+    "date" : "2026-10-29",
+    "countryCode" : "FR"
+  }
+}

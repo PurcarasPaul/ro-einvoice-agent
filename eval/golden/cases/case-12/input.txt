@@ -1,0 +1,19 @@
+# Factura fiscala VET 0486
+
+| Câmp | Valoare |
+|---|---|
+| Data | 2026-11-10 |
+| Scadenta | 2026-11-25 |
+| Furnizor | Clinica Veterinară Lăbuța S.R.L., CIF 9100009075, Reg. Com. J35/5120/2022, Str. Ștefan cel Mare nr. 4, Timișoara, jud. Timiș, 300171 |
+| Client | Logistic Dunărea Trans S.R.L., CIF RO9100008835, Reg. Com. J17/1456/2010, Str. Portului nr. 64, Galați, jud. Galați, 800025 |
+
+| # | Produs | UM | Cant | Pret | Valoare | Cota TVA |
+|---|---|---|---|---|---|---|
+| 1 | Consult veterinar câine pază | serv | 2 | 150,00 | 300,00 | - |
+| 2 | Vaccin antirabic | buc | 4 | 80,00 | 320,00 | - |
+
+**Total net:** 620,00 lei  
+**TVA:** 0,00 lei  
+**Total:** 620,00 lei
+
+Furnizorul nu este înregistrat în scopuri de TVA.

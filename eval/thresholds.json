@@ -1,0 +1,6 @@
+{
+  "_comment": "Regression gate run by EvalGateTest in CI. A recorded Claude run is gated on its own numbers minus a small margin; the offline baseline guards the deterministic pipeline (generator, validator, scorer).",
+  "baseline": { "minF1": 0.80, "minValid": 10 },
+  "claude-opus-5-5-low": { "minF1": 0.95, "minValid": 23 },
+  "claude-haiku-5-5-low": { "minF1": 0.90, "minValid": 20 }
+}

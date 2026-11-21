@@ -1,0 +1,83 @@
+{
+  "number" : "LVA-2026-0687",
+  "issueDate" : "2026-11-19",
+  "dueDate" : "2026-12-04",
+  "typeCode" : "380",
+  "currency" : "RON",
+  "taxCurrency" : null,
+  "seller" : {
+    "name" : "Livada Verde Agro S.R.L.",
+    "vatId" : "RO9100001233",
+    "companyId" : "J12/1187/2016",
+    "address" : {
+      "street" : "Str. Fabricii nr. 12",
+      "city" : "Cluj-Napoca",
+      "subdivision" : "RO-CJ",
+      "postalCode" : "400620",
+      "countryCode" : "RO"
+    }
+  },
+  "buyer" : {
+    "name" : "Brutăria Spicul de Aur S.R.L.",
+    "vatId" : "RO9100005197",
+    "companyId" : "J08/2210/2014",
+    "address" : {
+      "street" : "Str. Lungă nr. 203",
+      "city" : "Brașov",
+      "subdivision" : "RO-BV",
+      "postalCode" : "500058",
+      "countryCode" : "RO"
+    }
+  },
+  "lines" : [ {
+    "description" : "Mere Ionatan, calibru 65+",
+    "quantity" : 433,
+    "unitCode" : "KGM",
+    "unitPrice" : 3.60,
+    "netAmount" : 1558.80,
+    "vatCategory" : "S",
+    "vatRate" : 11
+  }, {
+    "description" : "Pere Williams",
+    "quantity" : 412,
+    "unitCode" : "KGM",
+    "unitPrice" : 5.40,
+    "netAmount" : 2224.80,
+    "vatCategory" : "S",
+    "vatRate" : 11
+  }, {
+    "description" : "Prune uscate ambalate 500 g",
+    "quantity" : 19,
+    "unitCode" : "H87",
+    "unitPrice" : 12.50,
+    "netAmount" : 237.50,
+    "vatCategory" : "S",
+    "vatRate" : 11
+  }, {
+    "description" : "Suc de mere natural 3 l",
+    "quantity" : 65,
+    "unitCode" : "H87",
+    "unitPrice" : 24.90,
+    "netAmount" : 1618.50,
+    "vatCategory" : "S",
+    "vatRate" : 11
+  } ],
+  "vatBreakdown" : [ {
+    "category" : "S",
+    "rate" : 11,
+    "taxableAmount" : 5639.60,
+    "taxAmount" : 620.36,
+    "exemptionReasonCode" : null,
+    "exemptionReason" : null
+  } ],
+  "totals" : {
+    "lineExtension" : 5639.60,
+    "taxExclusive" : 5639.60,
+    "vatAmount" : 620.36,
+    "taxInclusive" : 6259.96,
+    "payable" : 6259.96,
+    "vatAmountTaxCurrency" : null
+  },
+  "note" : null,
+  "delivery" : null
+}

@@ -1,0 +1,23 @@
+INVOICE TM-EXP-0283
+Date: 29 October 2026
+Due: 2026-11-13
+
+From: Țesătoria Mureșeană S.A.
+  VAT No: RO9100004957
+  Company reg.: J26/77/1998
+  Address: Str. Gheorghe Doja nr. 156, Târgu Mureș, jud. Mureș, 540146
+
+Bill to: Atelier Lumière SARL
+  VAT No: FR99999000111
+  Address: 12 rue de la Charité, 69002 Lyon, Rhône, France
+
+Description                                         Qty   Unit   Unit price       Amount      VAT
+Linen fabric 100%, 150 cm / Țesătură in              55      m         7.60       418.00 0% (scutit)
+Organic cotton canvas / Pânză bumbac                244      m         4.95     1,207.80 0% (scutit)
+
+Subtotal (EUR): 1,625.80
+VAT: 0.00
+Total due (EUR): 1,625.80
+Exchange rate (BNR): 1 EUR = 5.0874 RON. VAT in RON: 0.00
+Intra-community supply exempt from VAT, art. 294(2)(a) Romanian Fiscal Code / art. 138 Directive 2006/112/EC.
+Delivered on 2026-10-29 to FR.

@@ -1,0 +1,83 @@
+{
+  "number" : "LVA-2026-0552",
+  "issueDate" : "2026-11-04",
+  "dueDate" : "2026-11-19",
+  "typeCode" : "380",
+  "currency" : "RON",
+  "taxCurrency" : null,
+  "seller" : {
+    "name" : "Livada Verde Agro S.R.L.",
+    "vatId" : "RO9100001233",
+    "companyId" : "J12/1187/2016",
+    "address" : {
+      "street" : "Str. Fabricii nr. 12",
+      "city" : "Cluj-Napoca",
+      "subdivision" : "RO-CJ",
+      "postalCode" : "400620",
+      "countryCode" : "RO"
+    }
+  },
+  "buyer" : {
+    "name" : "Ferma Câmpia Bărăganului S.R.L.",
+    "vatId" : "RO9100011482",
+    "companyId" : "J21/312/2008",
+    "address" : {
+      "street" : "DN2A km 18",
+      "city" : "Slobozia",
+      "subdivision" : "RO-IL",
+      "postalCode" : "920001",
+      "countryCode" : "RO"
+    }
+  },
+  "lines" : [ {
+    "description" : "Mere Ionatan, calibru 65+",
+    "quantity" : 335,
+    "unitCode" : "KGM",
+    "unitPrice" : 3.60,
+    "netAmount" : 1206.00,
+    "vatCategory" : "S",
+    "vatRate" : 11
+  }, {
+    "description" : "Pere Williams",
+    "quantity" : 157,
+    "unitCode" : "KGM",
+    "unitPrice" : 5.40,
+    "netAmount" : 847.80,
+    "vatCategory" : "S",
+    "vatRate" : 11
+  }, {
+    "description" : "Prune uscate ambalate 500 g",
+    "quantity" : 75,
+    "unitCode" : "H87",
+    "unitPrice" : 12.50,
+    "netAmount" : 937.50,
+    "vatCategory" : "S",
+    "vatRate" : 11
+  }, {
+    "description" : "Suc de mere natural 3 l",
+    "quantity" : 53,
+    "unitCode" : "H87",
+    "unitPrice" : 24.90,
+    "netAmount" : 1319.70,
+    "vatCategory" : "S",
+    "vatRate" : 11
+  } ],
+  "vatBreakdown" : [ {
+    "category" : "S",
+    "rate" : 11,
+    "taxableAmount" : 4311.00,
+    "taxAmount" : 474.21,
+    "exemptionReasonCode" : null,
+    "exemptionReason" : null
+  } ],
+  "totals" : {
+    "lineExtension" : 4311.00,
+    "taxExclusive" : 4311.00,
+    "vatAmount" : 474.21,
+    "taxInclusive" : 4785.21,
+    "payable" : 4785.21,
+    "vatAmountTaxCurrency" : null
+  },
+  "note" : null,
+  "delivery" : null
+}

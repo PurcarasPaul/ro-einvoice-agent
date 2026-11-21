@@ -1,0 +1,75 @@
+{
+  "number" : "CFD-0400",
+  "issueDate" : "2026-09-15",
+  "dueDate" : "2026-09-30",
+  "typeCode" : "380",
+  "currency" : "RON",
+  "taxCurrency" : null,
+  "seller" : {
+    "name" : "Consult Fiscal Delta S.R.L.",
+    "vatId" : null,
+    "companyId" : "9100006427",
+    "address" : {
+      "street" : "Str. Mircea cel Bătrân nr. 9",
+      "city" : "Constanța",
+      "subdivision" : "RO-CT",
+      "postalCode" : "900663",
+      "countryCode" : "RO"
+    }
+  },
+  "buyer" : {
+    "name" : "Energo Solar Vest S.R.L.",
+    "vatId" : null,
+    "companyId" : "9100012615",
+    "address" : {
+      "street" : "Str. Republicii nr. 28",
+      "city" : "Oradea",
+      "subdivision" : "RO-BH",
+      "postalCode" : "410167",
+      "countryCode" : "RO"
+    }
+  },
+  "lines" : [ {
+    "description" : "Servicii contabilitate lunară",
+    "quantity" : 1,
+    "unitCode" : "MON",
+    "unitPrice" : 750.00,
+    "netAmount" : 750.00,
+    "vatCategory" : "O",
+    "vatRate" : null
+  }, {
+    "description" : "Întocmire bilanț anual",
+    "quantity" : 1,
+    "unitCode" : "C62",
+    "unitPrice" : 1200.00,
+    "netAmount" : 1200.00,
+    "vatCategory" : "O",
+    "vatRate" : null
+  }, {
+    "description" : "Consultanță fiscală",
+    "quantity" : 58,
+    "unitCode" : "HUR",
+    "unitPrice" : 150.00,
+    "netAmount" : 8700.00,
+    "vatCategory" : "O",
+    "vatRate" : null
+  } ],
+  "vatBreakdown" : [ {
+    "category" : "O",
+    "rate" : 0,
+    "taxableAmount" : 10650.00,
+    "taxAmount" : 0.00,
+    "exemptionReasonCode" : "VATEX-EU-O",
+    "exemptionReason" : "Neplătitor de TVA"
+  } ],
+  "totals" : {
+    "lineExtension" : 10650.00,
+    "taxExclusive" : 10650.00,
+    "vatAmount" : 0.00,
+    "taxInclusive" : 10650.00,
+    "payable" : 10650.00,
+    "vatAmountTaxCurrency" : null
+  },
+  "note" : null,
+  "delivery" : null
+}

@@ -1,0 +1,67 @@
+{
+  "number" : "SPN0142",
+  "issueDate" : "2026-09-16",
+  "dueDate" : "2026-10-16",
+  "typeCode" : "380",
+  "currency" : "EUR",
+  "taxCurrency" : "RON",
+  "seller" : {
+    "name" : "Studio Pixel Nord S.R.L.",
+    "vatId" : "RO9100003714",
+    "companyId" : "J40/14522/2019",
+    "address" : {
+      "street" : "Bd. Unirii nr. 45, bl. E3, ap. 12",
+      "city" : "SECTOR3",
+      "subdivision" : "RO-B",
+      "postalCode" : "030823",
+      "countryCode" : "RO"
+    }
+  },
+  "buyer" : {
+    "name" : "Țesătoria Mureșeană S.A.",
+    "vatId" : "RO9100004957",
+    "companyId" : "J26/77/1998",
+    "address" : {
+      "street" : "Str. Gheorghe Doja nr. 156",
+      "city" : "Târgu Mureș",
+      "subdivision" : "RO-MS",
+      "postalCode" : "540146",
+      "countryCode" : "RO"
+    }
+  },
+  "lines" : [ {
+    "description" : "Brand design package",
+    "quantity" : 3,
+    "unitCode" : "C62",
+    "unitPrice" : 900.00,
+    "netAmount" : 2700.00,
+    "vatCategory" : "S",
+    "vatRate" : 21
+  }, {
+    "description" : "UI design hours",
+    "quantity" : 28,
+    "unitCode" : "HUR",
+    "unitPrice" : 36.00,
+    "netAmount" : 1008.00,
+    "vatCategory" : "S",
+    "vatRate" : 21
+  } ],
+  "vatBreakdown" : [ {
+    "category" : "S",
+    "rate" : 21,
+    "taxableAmount" : 3708.00,
+    "taxAmount" : 778.68,
+    "exemptionReasonCode" : null,
+    "exemptionReason" : null
+  } ],
+  "totals" : {
+    "lineExtension" : 3708.00,
+    "taxExclusive" : 3708.00,
+    "vatAmount" : 778.68,
+    "taxInclusive" : 4486.68,
+    "payable" : 4486.68,
+    "vatAmountTaxCurrency" : 3961.46
+  },
+  "note" : null,
+  "delivery" : null
+}

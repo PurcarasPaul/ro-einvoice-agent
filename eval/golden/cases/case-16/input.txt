@@ -1,0 +1,28 @@
+F A C T U R A        Nr. LVA-2026-0552
+Data emiter11: 04/11/2026
+
+Furn1zor: Livada Verde
+C.U.I.: 9100001233
+Atribut fiscal: RO
+Nr.Reg.Com.: J12/1187/2016
+Sed1u: Str. Fabricii nr. 12, Cluj-Napoca, jud. Cluj, 400620
+
+Cumparator: Ferma Campia Baraganului SRL
+CIF RO9100011482  DN2A km 18, Slobozia, jud. Ialomita, 920001
+
+1) Mere Ionatan, calibru
+    65+
+    val. 1 206,00  | cant. 335 kg  | p.u. 3,60  | TVA 11
+2) Pere Williams
+    val. 847,80  | cant. 157 kg  | p.u. 5,40  | TVA 11
+3) Prune uscate ambalate
+    500 g
+    val. 937,50  | cant. 75 buc  | p.u. 12,50  | TVA 11
+4) Suc de mere natural 3 l
+    val. 1 319,70  | cant. 53 buc  | p.u. 24,90  | TVA 11
+
+T0TAL fara TVA ........ 4 311,00
+TVA ................... 474,21
+T0TAL DE PLATA (le1) .. 4 785,21
+
+Termen de plata: 15 zile de la emitere

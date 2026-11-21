@@ -1,0 +1,90 @@
+{
+  "number" : "BSA 0829",
+  "issueDate" : "2026-09-21",
+  "dueDate" : "2026-10-21",
+  "typeCode" : "380",
+  "currency" : "RON",
+  "taxCurrency" : null,
+  "seller" : {
+    "name" : "Brutăria Spicul de Aur S.R.L.",
+    "vatId" : "RO9100005197",
+    "companyId" : "J08/2210/2014",
+    "address" : {
+      "street" : "Str. Lungă nr. 203",
+      "city" : "Brașov",
+      "subdivision" : "RO-BV",
+      "postalCode" : "500058",
+      "countryCode" : "RO"
+    }
+  },
+  "buyer" : {
+    "name" : "Clinica Veterinară Lăbuța S.R.L.",
+    "vatId" : null,
+    "companyId" : "9100009075",
+    "address" : {
+      "street" : "Str. Ștefan cel Mare nr. 4",
+      "city" : "Timișoara",
+      "subdivision" : "RO-TM",
+      "postalCode" : "300171",
+      "countryCode" : "RO"
+    }
+  },
+  "lines" : [ {
+    "description" : "Pâine albă feliată 500 g",
+    "quantity" : 42,
+    "unitCode" : "H87",
+    "unitPrice" : 6.50,
+    "netAmount" : 273.00,
+    "vatCategory" : "S",
+    "vatRate" : 11
+  }, {
+    "description" : "Cozonac cu nucă 1 kg",
+    "quantity" : 107,
+    "unitCode" : "H87",
+    "unitPrice" : 38.00,
+    "netAmount" : 4066.00,
+    "vatCategory" : "S",
+    "vatRate" : 11
+  }, {
+    "description" : "Covrigi cu susan",
+    "quantity" : 112,
+    "unitCode" : "H87",
+    "unitPrice" : 2.20,
+    "netAmount" : 246.40,
+    "vatCategory" : "S",
+    "vatRate" : 11
+  }, {
+    "description" : "Ambalaj cadou carton",
+    "quantity" : 32,
+    "unitCode" : "H87",
+    "unitPrice" : 4.00,
+    "netAmount" : 128.00,
+    "vatCategory" : "S",
+    "vatRate" : 21
+  } ],
+  "vatBreakdown" : [ {
+    "category" : "S",
+    "rate" : 11,
+    "taxableAmount" : 4585.40,
+    "taxAmount" : 504.39,
+    "exemptionReasonCode" : null,
+    "exemptionReason" : null
+  }, {
+    "category" : "S",
+    "rate" : 21,
+    "taxableAmount" : 128.00,
+    "taxAmount" : 26.88,
+    "exemptionReasonCode" : null,
+    "exemptionReason" : null
+  } ],
+  "totals" : {
+    "lineExtension" : 4713.40,
+    "taxExclusive" : 4713.40,
+    "vatAmount" : 531.27,
+    "taxInclusive" : 5244.67,
+    "payable" : 5244.67,
+    "vatAmountTaxCurrency" : null
+  },
+  "note" : null,
+  "delivery" : null
+}

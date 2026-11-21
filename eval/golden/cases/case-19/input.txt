@@ -1,0 +1,15 @@
+Subiect: Factura ARC-INV-0868 - Arcadia Labs
+
+Bună ziua,
+
+Vă transmitem factura nr. ARC-INV-0868 din 2 noiembrie 2026, emisă de Soft Arcadia Labs S.R.L. (CIF RO9100010240, Reg. Com. J40/8890/2020, Str. Buzești nr. 71, et. 4, Sector 1, București, 011013) către Clinica Lăbuța (CIF 9100009075, Str. Ștefan cel Mare nr. 4, Timișoara, jud. Timiș, 300171).
+
+Detalii:
+  - Dezvoltare software: 61 ore la 220,00 lei = 13.420,00 lei + TVA 21%
+  - Licență Arcadia CRM – abonament lunar: 3 lună la 590,00 lei = 1.770,00 lei + TVA 21%
+  - Mentenanță aplicație: 1 lună la 1.200,00 lei = 1.200,00 lei + TVA 21%
+
+Valoare fără TVA: 16.390,00 lei, TVA: 3.441,90 lei, total de plată: 19.831,90 lei, scadentă la 17.11.2026.
+
+Cu stimă,
+Departamentul financiar, Arcadia Labs

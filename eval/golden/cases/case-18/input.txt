@@ -1,0 +1,24 @@
+FACTURA / INVOICE  nr. ALB/0510
+Data / Date: 13.10.2026   Scadență / Due date: 28.10.2026
+Monedă / Currency: EUR
+
+Furnizor / Supplier: Atelier Lemn Bucovina S.R.L.
+  CUI / VAT ID: RO9100007660
+  Nr. ORC / Reg. no.: J33/640/2013
+  Adresă / Address: Calea Unirii nr. 31, Suceava, jud. Suceava, 720015
+
+Client / Customer: Atelier Lumière SARL
+  CUI / VAT ID: FR99999000111
+  Adresă / Address: 12 rue de la Charité, 69002 Lyon, Rhône, France
+
+1. Solid oak dining table / Masă stejar masiv
+   18 pcs x 820,00 = 14.760,00   TVA/VAT 0% (scutit)
+2. Beech wood chair / Scaun lemn fag
+   5 pcs x 95,00 = 475,00   TVA/VAT 0% (scutit)
+
+Bază impozabilă / Net: 15.235,00
+TVA / VAT: 0,00
+Total / Grand total: 15.235,00 EUR
+Curs / Rate 1 EUR = 5,0874 RON;  TVA în lei / VAT in RON: 0,00
+Livrare intracomunitară scutită de TVA, art. 294 alin. (2) lit. a) Cod fiscal.
+Data livrării: 13.10.2026, țara de livrare: FR.

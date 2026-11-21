@@ -1,0 +1,75 @@
+{
+  "number" : "ARC-INV-0868",
+  "issueDate" : "2026-11-02",
+  "dueDate" : "2026-11-17",
+  "typeCode" : "380",
+  "currency" : "RON",
+  "taxCurrency" : null,
+  "seller" : {
+    "name" : "Soft Arcadia Labs S.R.L.",
+    "vatId" : "RO9100010240",
+    "companyId" : "J40/8890/2020",
+    "address" : {
+      "street" : "Str. Buzești nr. 71, et. 4",
+      "city" : "SECTOR1",
+      "subdivision" : "RO-B",
+      "postalCode" : "011013",
+      "countryCode" : "RO"
+    }
+  },
+  "buyer" : {
+    "name" : "Clinica Veterinară Lăbuța S.R.L.",
+    "vatId" : null,
+    "companyId" : "9100009075",
+    "address" : {
+      "street" : "Str. Ștefan cel Mare nr. 4",
+      "city" : "Timișoara",
+      "subdivision" : "RO-TM",
+      "postalCode" : "300171",
+      "countryCode" : "RO"
+    }
+  },
+  "lines" : [ {
+    "description" : "Dezvoltare software",
+    "quantity" : 61,
+    "unitCode" : "HUR",
+    "unitPrice" : 220.00,
+    "netAmount" : 13420.00,
+    "vatCategory" : "S",
+    "vatRate" : 21
+  }, {
+    "description" : "Licență Arcadia CRM – abonament lunar",
+    "quantity" : 3,
+    "unitCode" : "MON",
+    "unitPrice" : 590.00,
+    "netAmount" : 1770.00,
+    "vatCategory" : "S",
+    "vatRate" : 21
+  }, {
+    "description" : "Mentenanță aplicație",
+    "quantity" : 1,
+    "unitCode" : "MON",
+    "unitPrice" : 1200.00,
+    "netAmount" : 1200.00,
+    "vatCategory" : "S",
+    "vatRate" : 21
+  } ],
+  "vatBreakdown" : [ {
+    "category" : "S",
+    "rate" : 21,
+    "taxableAmount" : 16390.00,
+    "taxAmount" : 3441.90,
+    "exemptionReasonCode" : null,
+    "exemptionReason" : null
+  } ],
+  "totals" : {
+    "lineExtension" : 16390.00,
+    "taxExclusive" : 16390.00,
+    "vatAmount" : 3441.90,
+    "taxInclusive" : 19831.90,
+    "payable" : 19831.90,
+    "vatAmountTaxCurrency" : null
+  },
+  "note" : null,
+  "delivery" : null
+}

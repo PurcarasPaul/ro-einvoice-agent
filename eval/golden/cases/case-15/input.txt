@@ -1,0 +1,30 @@
+F A C T U R A        Nr. CAB 0794
+Data emiter11: 08/11/2026
+
+Furn1zor: Cărămida Albastră
+C.U.I.: 9100002484
+Atribut fiscal: RO
+Nr.Reg.Com.: J22/905/2011
+Sed1u: Șos. Păcurari nr. 87, Iași, jud. Iași, 700545
+
+Cumparator: Energo Solar Vest SRL
+CIF RO9100012615  Str. Republicii nr. 28, Oradea, jud. Bihor, 410167
+
+1) Cărămidă Porotherm 25
+    N+F
+    val. 816,40  | cant. 104 buc  | p.u. 7,85  | TVA 21
+2) Ciment Portland 40 kg
+    val. 455,00  | cant. 14 buc  | p.u. 32,50  | TVA 21
+3) Mortar adeziv 25 kg
+    val. 3 625,60  | cant. 88 buc  | p.u. 41,20  | TVA 21
+4) Plasă sudată 2x3 m
+    val. 7 031,00  | cant. 79 buc  | p.u. 89,00  | TVA 21
+5) Transport materiale pe
+    șantier
+    val. 700,00  | cant. 2 serv  | p.u. 350,00  | TVA 21
+
+T0TAL fara TVA ........ 12 628,00
+TVA ................... 2 651,88
+T0TAL DE PLATA (le1) .. 15 279,88
+
+Termen de plata: 30 zile de la emitere

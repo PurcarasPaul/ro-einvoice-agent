@@ -1,0 +1,25 @@
+FACTURĂ
+Seria și nr.: CFD-0113    Data emiterii: 30.09.2026
+Termen de plată: 15.10.2026
+Moneda: RON
+
+FURNIZOR: Consult Fiscal Delta S.R.L.
+  CIF: 9100006427
+  Reg. Com.: J13/3301/2021
+  Sediul: Str. Mircea cel Bătrân nr. 9, Constanța, jud. Constanța, 900663
+
+CUMPĂRĂTOR: Atelier Lemn Bucovina S.R.L.
+  CIF: RO9100007660
+  Reg. Com.: J33/640/2013
+  Sediul: Calea Unirii nr. 31, Suceava, jud. Suceava, 720015
+
+Nr. Denumire produse/servicii                 U.M.   Cant.      Preț unitar   Valoare      TVA
+1   Servicii contabilitate lunară                lună   3          750,00        2.250,00     -
+2   Întocmire bilanț anual                       serv   1          1.200,00      1.200,00     -
+3   Consultanță fiscală                          ore    62         150,00        9.300,00     -
+
+Total fără TVA: 12.750,00 RON
+Total TVA: 0,00
+TOTAL DE PLATĂ: 12.750,00 RON
+Furnizorul nu este înregistrat în scopuri de TVA.
+Factura circulă fără semnătură și ștampilă conform art. 319 alin. (29) Cod fiscal.

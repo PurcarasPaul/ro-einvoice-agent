@@ -1,0 +1,67 @@
+{
+  "number" : "ESV-0328",
+  "issueDate" : "2026-10-22",
+  "dueDate" : "2026-11-06",
+  "typeCode" : "380",
+  "currency" : "EUR",
+  "taxCurrency" : "RON",
+  "seller" : {
+    "name" : "Energo Solar Vest S.R.L.",
+    "vatId" : "RO9100012615",
+    "companyId" : "J05/2788/2018",
+    "address" : {
+      "street" : "Str. Republicii nr. 28",
+      "city" : "Oradea",
+      "subdivision" : "RO-BH",
+      "postalCode" : "410167",
+      "countryCode" : "RO"
+    }
+  },
+  "buyer" : {
+    "name" : "Cărămida Albastră Construct S.R.L.",
+    "vatId" : "RO9100002484",
+    "companyId" : "J22/905/2011",
+    "address" : {
+      "street" : "Șos. Păcurari nr. 87",
+      "city" : "Iași",
+      "subdivision" : "RO-IS",
+      "postalCode" : "700545",
+      "countryCode" : "RO"
+    }
+  },
+  "lines" : [ {
+    "description" : "Panou fotovoltaic 450 W",
+    "quantity" : 99,
+    "unitCode" : "H87",
+    "unitPrice" : 138.00,
+    "netAmount" : 13662.00,
+    "vatCategory" : "S",
+    "vatRate" : 21
+  }, {
+    "description" : "Invertor hibrid 10 kW",
+    "quantity" : 54,
+    "unitCode" : "H87",
+    "unitPrice" : 1380.00,
+    "netAmount" : 74520.00,
+    "vatCategory" : "S",
+    "vatRate" : 21
+  } ],
+  "vatBreakdown" : [ {
+    "category" : "S",
+    "rate" : 21,
+    "taxableAmount" : 88182.00,
+    "taxAmount" : 18518.22,
+    "exemptionReasonCode" : null,
+    "exemptionReason" : null
+  } ],
+  "totals" : {
+    "lineExtension" : 88182.00,
+    "taxExclusive" : 88182.00,
+    "vatAmount" : 18518.22,
+    "taxInclusive" : 106700.22,
+    "payable" : 106700.22,
+    "vatAmountTaxCurrency" : 94209.59
+  },
+  "note" : null,
+  "delivery" : null
+}

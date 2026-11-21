@@ -1,0 +1,69 @@
+name: ci
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      live_eval:
+        description: "Run a live eval against the Claude API (spends money; needs the ANTHROPIC_API_KEY secret)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "21"
+          cache: maven
+      # Unit tests + the eval gate: the offline baseline and every recorded Claude run are replayed from
+      # eval/cassettes and must stay above eval/thresholds.json. No API key, no network, no cost.
+      - name: Build, test, replay evals
+        run: ./mvnw -B verify
+      - name: Replay eval report
+        run: |
+          for dir in eval/cassettes/*/; do
+            run=$(basename "$dir"); [ "$run" = demo ] && continue
+            model=${run%-*}; effort=${run##*-}
+            java -jar target/ro-einvoice-agent.jar eval --mode replay --model "$model" --effort "$effort" --out "target/eval/$run"
+          done
+          java -jar target/ro-einvoice-agent.jar eval --mode baseline --out target/eval/baseline
+      - uses: actions/upload-artifact@v4
+        with:
+          name: eval-reports
+          path: target/eval/
+
+  live-eval:
+    # Only on demand, and only when the repository has the secret: a fork or a PR never spends money.
+    if: github.event_name == 'workflow_dispatch' && inputs.live_eval
+    needs: build
+    runs-on: ubuntu-latest
+    env:
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "21"
+          cache: maven
+      - name: Check the key is configured
+        run: |
+          if [ -z "$ANTHROPIC_API_KEY" ]; then echo "No ANTHROPIC_API_KEY secret; skipping the live eval."; echo "SKIP=1" >> "$GITHUB_ENV"; fi
+      - name: Live eval (budget-capped)
+        if: env.SKIP != '1'
+        run: |
+          ./mvnw -B -q package -DskipTests
+          java -jar target/ro-einvoice-agent.jar eval --mode live --model claude-haiku-5-5 --budget-usd 0.50 --out target/eval/live-haiku
+      - uses: actions/upload-artifact@v4
+        if: env.SKIP != '1'
+        with:
+          name: live-eval-report
+          path: target/eval/

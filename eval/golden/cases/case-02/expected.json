@@ -1,0 +1,83 @@
+{
+  "number" : "CAB 0894",
+  "issueDate" : "2026-10-02",
+  "dueDate" : "2026-11-01",
+  "typeCode" : "380",
+  "currency" : "RON",
+  "taxCurrency" : null,
+  "seller" : {
+    "name" : "Cărămida Albastră Construct S.R.L.",
+    "vatId" : "RO9100002484",
+    "companyId" : "J22/905/2011",
+    "address" : {
+      "street" : "Șos. Păcurari nr. 87",
+      "city" : "Iași",
+      "subdivision" : "RO-IS",
+      "postalCode" : "700545",
+      "countryCode" : "RO"
+    }
+  },
+  "buyer" : {
+    "name" : "Logistic Dunărea Trans S.R.L.",
+    "vatId" : "RO9100008835",
+    "companyId" : "J17/1456/2010",
+    "address" : {
+      "street" : "Str. Portului nr. 64",
+      "city" : "Galați",
+      "subdivision" : "RO-GL",
+      "postalCode" : "800025",
+      "countryCode" : "RO"
+    }
+  },
+  "lines" : [ {
+    "description" : "Cărămidă Porotherm 25 N+F",
+    "quantity" : 120,
+    "unitCode" : "H87",
+    "unitPrice" : 7.85,
+    "netAmount" : 942.00,
+    "vatCategory" : "S",
+    "vatRate" : 21
+  }, {
+    "description" : "Ciment Portland 40 kg",
+    "quantity" : 1,
+    "unitCode" : "H87",
+    "unitPrice" : 32.50,
+    "netAmount" : 32.50,
+    "vatCategory" : "S",
+    "vatRate" : 21
+  }, {
+    "description" : "Mortar adeziv 25 kg",
+    "quantity" : 70,
+    "unitCode" : "H87",
+    "unitPrice" : 41.20,
+    "netAmount" : 2884.00,
+    "vatCategory" : "S",
+    "vatRate" : 21
+  }, {
+    "description" : "Plasă sudată 2x3 m",
+    "quantity" : 53,
+    "unitCode" : "H87",
+    "unitPrice" : 89.00,
+    "netAmount" : 4717.00,
+    "vatCategory" : "S",
+    "vatRate" : 21
+  } ],
+  "vatBreakdown" : [ {
+    "category" : "S",
+    "rate" : 21,
+    "taxableAmount" : 8575.50,
+    "taxAmount" : 1800.86,
+    "exemptionReasonCode" : null,
+    "exemptionReason" : null
+  } ],
+  "totals" : {
+    "lineExtension" : 8575.50,
+    "taxExclusive" : 8575.50,
+    "vatAmount" : 1800.86,
+    "taxInclusive" : 10376.36,
+    "payable" : 10376.36,
+    "vatAmountTaxCurrency" : null
+  },
+  "note" : null,
+  "delivery" : null
+}

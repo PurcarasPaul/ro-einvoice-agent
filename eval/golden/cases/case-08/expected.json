@@ -1,0 +1,70 @@
+{
+  "number" : "LDT-0782",
+  "issueDate" : "2026-09-25",
+  "dueDate" : "2026-10-25",
+  "typeCode" : "380",
+  "currency" : "EUR",
+  "taxCurrency" : "RON",
+  "seller" : {
+    "name" : "Logistic Dunărea Trans S.R.L.",
+    "vatId" : "RO9100008835",
+    "companyId" : "J17/1456/2010",
+    "address" : {
+      "street" : "Str. Portului nr. 64",
+      "city" : "Galați",
+      "subdivision" : "RO-GL",
+      "postalCode" : "800025",
+      "countryCode" : "RO"
+    }
+  },
+  "buyer" : {
+    "name" : "Duna Logisztika Kft.",
+    "vatId" : "HU99900011",
+    "companyId" : null,
+    "address" : {
+      "street" : "Ipar utca 3",
+      "city" : "Győr",
+      "subdivision" : "HU-GS",
+      "postalCode" : "9027",
+      "countryCode" : "HU"
+    }
+  },
+  "lines" : [ {
+    "description" : "International road freight Galați – Győr",
+    "quantity" : 2,
+    "unitCode" : "C62",
+    "unitPrice" : 1850.00,
+    "netAmount" : 3700.00,
+    "vatCategory" : "K",
+    "vatRate" : 0
+  }, {
+    "description" : "Waiting time at loading",
+    "quantity" : 48,
+    "unitCode" : "HUR",
+    "unitPrice" : 25.00,
+    "netAmount" : 1200.00,
+    "vatCategory" : "K",
+    "vatRate" : 0
+  } ],
+  "vatBreakdown" : [ {
+    "category" : "K",
+    "rate" : 0,
+    "taxableAmount" : 4900.00,
+    "taxAmount" : 0.00,
+    "exemptionReasonCode" : "VATEX-EU-IC",
+    "exemptionReason" : "Livrare intracomunitară scutită conform art. 294 alin. (2) lit. a) Cod fiscal"
+  } ],
+  "totals" : {
+    "lineExtension" : 4900.00,
+    "taxExclusive" : 4900.00,
+    "vatAmount" : 0.00,
+    "taxInclusive" : 4900.00,
+    "payable" : 4900.00,
+    "vatAmountTaxCurrency" : 0.00
+  },
+  "note" : null,
+  "delivery" : {
+    "date" : "2026-09-25",
+    "countryCode" : "HU"
+  }
+}

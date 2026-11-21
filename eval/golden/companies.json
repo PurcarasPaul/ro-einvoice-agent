@@ -1,0 +1,193 @@
+[ {
+  "cui" : "9100001233",
+  "name" : "LIVADA VERDE AGRO S.R.L.",
+  "vatRegistered" : true,
+  "eFacturaRegistered" : true,
+  "inactive" : false,
+  "registrationNumber" : "J12/1187/2016",
+  "address" : {
+    "street" : "Str. Fabricii nr. 12",
+    "city" : "Cluj-Napoca",
+    "subdivision" : "RO-CJ",
+    "postalCode" : "400620",
+    "countryCode" : "RO"
+  },
+  "source" : "fixture",
+  "asOf" : "2026-11-20"
+}, {
+  "cui" : "9100002484",
+  "name" : "CĂRĂMIDA ALBASTRĂ CONSTRUCT S.R.L.",
+  "vatRegistered" : true,
+  "eFacturaRegistered" : true,
+  "inactive" : false,
+  "registrationNumber" : "J22/905/2011",
+  "address" : {
+    "street" : "Șos. Păcurari nr. 87",
+    "city" : "Iași",
+    "subdivision" : "RO-IS",
+    "postalCode" : "700545",
+    "countryCode" : "RO"
+  },
+  "source" : "fixture",
+  "asOf" : "2026-11-20"
+}, {
+  "cui" : "9100003714",
+  "name" : "STUDIO PIXEL NORD S.R.L.",
+  "vatRegistered" : true,
+  "eFacturaRegistered" : true,
+  "inactive" : false,
+  "registrationNumber" : "J40/14522/2019",
+  "address" : {
+    "street" : "Bd. Unirii nr. 45, bl. E3, ap. 12",
+    "city" : "SECTOR3",
+    "subdivision" : "RO-B",
+    "postalCode" : "030823",
+    "countryCode" : "RO"
+  },
+  "source" : "fixture",
+  "asOf" : "2026-11-20"
+}, {
+  "cui" : "9100004957",
+  "name" : "ȚESĂTORIA MUREȘEANĂ S.A.",
+  "vatRegistered" : true,
+  "eFacturaRegistered" : true,
+  "inactive" : false,
+  "registrationNumber" : "J26/77/1998",
+  "address" : {
+    "street" : "Str. Gheorghe Doja nr. 156",
+    "city" : "Târgu Mureș",
+    "subdivision" : "RO-MS",
+    "postalCode" : "540146",
+    "countryCode" : "RO"
+  },
+  "source" : "fixture",
+  "asOf" : "2026-11-20"
+}, {
+  "cui" : "9100005197",
+  "name" : "BRUTĂRIA SPICUL DE AUR S.R.L.",
+  "vatRegistered" : true,
+  "eFacturaRegistered" : true,
+  "inactive" : false,
+  "registrationNumber" : "J08/2210/2014",
+  "address" : {
+    "street" : "Str. Lungă nr. 203",
+    "city" : "Brașov",
+    "subdivision" : "RO-BV",
+    "postalCode" : "500058",
+    "countryCode" : "RO"
+  },
+  "source" : "fixture",
+  "asOf" : "2026-11-20"
+}, {
+  "cui" : "9100006427",
+  "name" : "CONSULT FISCAL DELTA S.R.L.",
+  "vatRegistered" : false,
+  "eFacturaRegistered" : true,
+  "inactive" : false,
+  "registrationNumber" : "J13/3301/2021",
+  "address" : {
+    "street" : "Str. Mircea cel Bătrân nr. 9",
+    "city" : "Constanța",
+    "subdivision" : "RO-CT",
+    "postalCode" : "900663",
+    "countryCode" : "RO"
+  },
+  "source" : "fixture",
+  "asOf" : "2026-11-20"
+}, {
+  "cui" : "9100007660",
+  "name" : "ATELIER LEMN BUCOVINA S.R.L.",
+  "vatRegistered" : true,
+  "eFacturaRegistered" : true,
+  "inactive" : false,
+  "registrationNumber" : "J33/640/2013",
+  "address" : {
+    "street" : "Calea Unirii nr. 31",
+    "city" : "Suceava",
+    "subdivision" : "RO-SV",
+    "postalCode" : "720015",
+    "countryCode" : "RO"
+  },
+  "source" : "fixture",
+  "asOf" : "2026-11-20"
+}, {
+  "cui" : "9100008835",
+  "name" : "LOGISTIC DUNĂREA TRANS S.R.L.",
+  "vatRegistered" : true,
+  "eFacturaRegistered" : true,
+  "inactive" : false,
+  "registrationNumber" : "J17/1456/2010",
+  "address" : {
+    "street" : "Str. Portului nr. 64",
+    "city" : "Galați",
+    "subdivision" : "RO-GL",
+    "postalCode" : "800025",
+    "countryCode" : "RO"
+  },
+  "source" : "fixture",
+  "asOf" : "2026-11-20"
+}, {
+  "cui" : "9100009075",
+  "name" : "CLINICA VETERINARĂ LĂBUȚA S.R.L.",
+  "vatRegistered" : false,
+  "eFacturaRegistered" : true,
+  "inactive" : false,
+  "registrationNumber" : "J35/5120/2022",
+  "address" : {
+    "street" : "Str. Ștefan cel Mare nr. 4",
+    "city" : "Timișoara",
+    "subdivision" : "RO-TM",
+    "postalCode" : "300171",
+    "countryCode" : "RO"
+  },
+  "source" : "fixture",
+  "asOf" : "2026-11-20"
+}, {
+  "cui" : "9100010240",
+  "name" : "SOFT ARCADIA LABS S.R.L.",
+  "vatRegistered" : true,
+  "eFacturaRegistered" : true,
+  "inactive" : false,
+  "registrationNumber" : "J40/8890/2020",
+  "address" : {
+    "street" : "Str. Buzești nr. 71, et. 4",
+    "city" : "SECTOR1",
+    "subdivision" : "RO-B",
+    "postalCode" : "011013",
+    "countryCode" : "RO"
+  },
+  "source" : "fixture",
+  "asOf" : "2026-11-20"
+}, {
+  "cui" : "9100011482",
+  "name" : "FERMA CÂMPIA BĂRĂGANULUI S.R.L.",
+  "vatRegistered" : true,
+  "eFacturaRegistered" : true,
+  "inactive" : false,
+  "registrationNumber" : "J21/312/2008",
+  "address" : {
+    "street" : "DN2A km 18",
+    "city" : "Slobozia",
+    "subdivision" : "RO-IL",
+    "postalCode" : "920001",
+    "countryCode" : "RO"
+  },
+  "source" : "fixture",
+  "asOf" : "2026-11-20"
+}, {
+  "cui" : "9100012615",
+  "name" : "ENERGO SOLAR VEST S.R.L.",
+  "vatRegistered" : true,
+  "eFacturaRegistered" : true,
+  "inactive" : false,
+  "registrationNumber" : "J05/2788/2018",
+  "address" : {
+    "street" : "Str. Republicii nr. 28",
+    "city" : "Oradea",
+    "subdivision" : "RO-BH",
+    "postalCode" : "410167",
+    "countryCode" : "RO"
+  },
+  "source" : "fixture",
+  "asOf" : "2026-11-20"
+} ]

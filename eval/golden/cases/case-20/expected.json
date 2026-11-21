@@ -1,0 +1,67 @@
+{
+  "number" : "LDT-0117",
+  "issueDate" : "2026-10-08",
+  "dueDate" : "2026-11-07",
+  "typeCode" : "380",
+  "currency" : "RON",
+  "taxCurrency" : null,
+  "seller" : {
+    "name" : "Logistic Dunărea Trans S.R.L.",
+    "vatId" : "RO9100008835",
+    "companyId" : "J17/1456/2010",
+    "address" : {
+      "street" : "Str. Portului nr. 64",
+      "city" : "Galați",
+      "subdivision" : "RO-GL",
+      "postalCode" : "800025",
+      "countryCode" : "RO"
+    }
+  },
+  "buyer" : {
+    "name" : "Ferma Câmpia Bărăganului S.R.L.",
+    "vatId" : "RO9100011482",
+    "companyId" : "J21/312/2008",
+    "address" : {
+      "street" : "DN2A km 18",
+      "city" : "Slobozia",
+      "subdivision" : "RO-IL",
+      "postalCode" : "920001",
+      "countryCode" : "RO"
+    }
+  },
+  "lines" : [ {
+    "description" : "Transport marfă Galați – București",
+    "quantity" : 2,
+    "unitCode" : "C62",
+    "unitPrice" : 2400.00,
+    "netAmount" : 4800.00,
+    "vatCategory" : "S",
+    "vatRate" : 21
+  }, {
+    "description" : "Manipulare paleți",
+    "quantity" : 67,
+    "unitCode" : "H87",
+    "unitPrice" : 35.00,
+    "netAmount" : 2345.00,
+    "vatCategory" : "S",
+    "vatRate" : 21
+  } ],
+  "vatBreakdown" : [ {
+    "category" : "S",
+    "rate" : 21,
+    "taxableAmount" : 7145.00,
+    "taxAmount" : 1500.45,
+    "exemptionReasonCode" : null,
+    "exemptionReason" : null
+  } ],
+  "totals" : {
+    "lineExtension" : 7145.00,
+    "taxExclusive" : 7145.00,
+    "vatAmount" : 1500.45,
+    "taxInclusive" : 8645.45,
+    "payable" : 8645.45,
+    "vatAmountTaxCurrency" : null
+  },
+  "note" : null,
+  "delivery" : null
+}
