@@ -1,0 +1,7 @@
+# LF everywhere: invoice texts are part of the recorded request hash, so line endings must not differ by OS.
+* text=auto eol=lf
+*.cmd text eol=crlf
+*.ps1 text eol=crlf
+*.pdf binary
+*.gif binary
+*.jar binary

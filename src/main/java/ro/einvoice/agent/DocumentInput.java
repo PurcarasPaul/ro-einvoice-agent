@@ -17,6 +17,11 @@ public record DocumentInput(String name, String text, byte[] pdf) {
 
     private static final int MIN_TEXT_CHARS = 80;
 
+    /** Line endings are normalised: the text is part of the recorded request, so CRLF vs LF must not matter. */
+    public DocumentInput {
+        text = text == null ? null : text.replace("\r\n", "\n");
+    }
+
     public static DocumentInput ofText(String name, String text) {
         return new DocumentInput(name, text, null);
     }
