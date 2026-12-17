@@ -187,6 +187,28 @@ class CiusRoValidatorTest {
         assertThat(ids(inv.withSeller(spaced))).containsExactly("BR-RO-100");
     }
 
+    @Test
+    void paymentTermsOrAnInvoicingPeriodReplaceTheDates() {
+        Invoice inv = TestData.expected("case-01").withDueDate(null);
+        String terms = writer.write(inv).replaceFirst("<cac:TaxTotal>",
+                "<cac:PaymentTerms><cbc:Note>30 zile</cbc:Note></cac:PaymentTerms><cac:TaxTotal>");
+        assertThat(validator.validateXml(terms).violations()).isEmpty();
+
+        Invoice eu = TestData.expected("case-04");
+        String period = writer.write(eu.withDelivery(new Invoice.Delivery(null, eu.delivery().countryCode())))
+                .replaceFirst("<cac:AccountingSupplierParty>", "<cac:InvoicePeriod><cbc:StartDate>2026-09-01</cbc:StartDate>"
+                        + "</cac:InvoicePeriod><cac:AccountingSupplierParty>");
+        assertThat(validator.validateXml(period).violations()).isEmpty();
+    }
+
+    @Test
+    void aTaxRegistrationIdIsNotReadAsAVatId() {
+        Invoice inv = TestData.expected("case-06"); // seller not VAT registered
+        String xml = writer.write(inv).replaceFirst("<cac:PartyLegalEntity>", "<cac:PartyTaxScheme><cbc:CompanyID>"
+                + inv.seller().companyId() + "</cbc:CompanyID><cac:TaxScheme/></cac:PartyTaxScheme><cac:PartyLegalEntity>");
+        assertThat(validator.validateXml(xml).violations()).isEmpty();
+    }
+
     // ---- helpers ----
 
     private void assertBreaks(UnaryOperator<Invoice> mutation, String... ruleIds) {

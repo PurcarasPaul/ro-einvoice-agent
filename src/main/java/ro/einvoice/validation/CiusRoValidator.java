@@ -48,7 +48,8 @@ public final class CiusRoValidator {
     }
 
     /** What a check sees besides the invoice. */
-    public record Ctx(String customizationId, BiConsumer<String, String> fail) {
+    public record Ctx(String customizationId, boolean paymentTerms, boolean invoicePeriod,
+                      BiConsumer<String, String> fail) {
         void fail(String location, String message) {
             fail.accept(location, message);
         }
@@ -269,13 +270,14 @@ public final class CiusRoValidator {
             new Rule("BR-CO-25", Source.EN16931, "If the amount due (BT-115) is positive, the payment due date (BT-9) or the payment terms (BT-20) shall be present.",
                     (inv, c) -> {
                         BigDecimal due = totals(inv).payable();
-                        if (due != null && due.signum() > 0 && inv.dueDate() == null) {
+                        if (due != null && due.signum() > 0 && inv.dueDate() == null && !c.paymentTerms()) {
                             c.fail("BT-9", "an amount is due, so the payment due date is required (look for 'scadență', 'termen de plată', 'due')");
                         }
                     }),
             new Rule("BR-IC-11", Source.EN16931, "An intra-community supply (K) shall have the actual delivery date (BT-72) or an invoicing period (BG-14).",
                     (inv, c) -> {
-                        if (has(inv, EnumSet.of(VatCategory.K)) && (inv.delivery() == null || inv.delivery().date() == null)) {
+                        if (has(inv, EnumSet.of(VatCategory.K)) && !c.invoicePeriod()
+                                && (inv.delivery() == null || inv.delivery().date() == null)) {
                             c.fail("BT-72", "intra-community supply needs the delivery date (use the date printed, or the issue date if the document says delivery on issue)");
                         }
                     }),
@@ -378,7 +380,7 @@ public final class CiusRoValidator {
             out.add(new Violation("XML-02", FATAL, "/", problem));
         }
         for (Rule rule : RULES) {
-            var ctx = new Ctx(parsed.customizationId(),
+            var ctx = new Ctx(parsed.customizationId(), parsed.paymentTerms(), parsed.invoicePeriod(),
                     (loc, msg) -> out.add(new Violation(ruleId(rule, loc), FATAL, loc, msg)));
             rule.check().run(parsed.invoice(), ctx);
         }

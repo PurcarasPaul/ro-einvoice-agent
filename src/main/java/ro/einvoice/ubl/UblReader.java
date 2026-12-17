@@ -30,8 +30,12 @@ import static ro.einvoice.ubl.Ubl.NS_CBC;
  */
 public final class UblReader {
 
-    /** Result of reading a UBL document. */
-    public record Parsed(String customizationId, Invoice invoice, List<String> problems) {
+    /**
+     * Result of reading a UBL document. {@code paymentTerms} (BT-20) and {@code invoicePeriod} (BG-14) say whether
+     * those elements are present: they satisfy BR-CO-25 and BR-IC-11 but are not part of the {@link Invoice} profile.
+     */
+    public record Parsed(String customizationId, Invoice invoice, boolean paymentTerms, boolean invoicePeriod,
+                         List<String> problems) {
     }
 
     public Parsed read(String xml) {
@@ -130,7 +134,11 @@ public final class UblReader {
                         child(d, NS_CAC, "DeliveryLocation").flatMap(l -> child(l, NS_CAC, "Address"))
                                 .flatMap(a -> child(a, NS_CAC, "Country")).map(c -> r.text(c, "IdentificationCode"))
                                 .orElse(null))).orElse(null));
-        return new Parsed(r.text(root, "CustomizationID"), invoice, List.copyOf(problems));
+        return new Parsed(r.text(root, "CustomizationID"), invoice,
+                child(root, NS_CAC, "PaymentTerms").map(t -> r.text(t, "Note")).isPresent(),
+                child(root, NS_CAC, "InvoicePeriod")
+                        .filter(p -> r.date(p, "StartDate") != null || r.date(p, "EndDate") != null).isPresent(),
+                List.copyOf(problems));
     }
 
     private static Party party(R r, Element root, String wrapper) {
@@ -147,6 +155,8 @@ public final class UblReader {
                         child(pa, NS_CAC, "Country").map(c -> r.text(c, "IdentificationCode")).orElse(null)))
                 .orElse(null);
         String vatId = children(party, NS_CAC, "PartyTaxScheme").stream()
+                // Another scheme (BT-32) holds a tax registration id, which is not a VAT identifier.
+                .filter(pts -> child(pts, NS_CAC, "TaxScheme").map(ts -> "VAT".equals(r.text(ts, "ID"))).orElse(false))
                 .map(pts -> r.text(pts, "CompanyID"))
                 .filter(v -> v != null)
                 .findFirst().orElse(null);
