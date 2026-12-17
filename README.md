@@ -73,7 +73,7 @@ in EUR with VAT in RON, sellers that are not VAT-registered, and Bucharest secto
 |---|---|---|---|---|---|---|
 | Heuristic baseline (regex, no LLM) | 83.8% | 90.8% | 77.8% | 12 / 25 | $0 | 5 ms |
 | Claude Opus 5.5 (effort low) | *pending first recorded run* | | | | *est. ~$0.12* | |
-| Claude Haiku 5.5 (effort low) | *pending first recorded run* | | | | *est. ~$0.004* | |
+| Claude Haiku 5.5 (effort low) | *pending first recorded run* | | | | *est. ~$0.003* | |
 
 The baseline is strong on clean templates and falls apart on scans (46.6% F1) and on mixed rates (67.4%). That
 gap is what the agent is for. Full report: [`eval/reports/baseline/report.md`](eval/reports/baseline/report.md),
@@ -175,8 +175,9 @@ offline baseline, which runs today, guards the deterministic parts: writer, vali
 
 **Cost per invoice.** Every call's usage is priced at list price ([`Pricing`](src/main/java/ro/einvoice/agent/Pricing.java))
 and summed per invoice: input, output, cache writes and cache reads. Estimated before the first live run: about
-3 model calls and 12k input / 3.5k output tokens per invoice, so ~$0.12 on Opus 5.5 at low effort and ~$0.004
-on Haiku 5.5. The report will show the measured figure. Live runs take `--budget-usd` and stop before going over.
+3 model calls and 12k input / 3.5k output tokens per invoice, so ~$0.12 on Opus 5.5 at low effort and ~$0.003
+on Haiku 5.5. The report will show the measured figure. Live runs take `--budget-usd` and
+start no new invoice once it is spent, so the last one can go slightly over.
 
 ## What ANAF's validator taught the local one
 
@@ -220,10 +221,16 @@ eval/cassettes/ recorded Claude runs, replayed by CI (not in the repo yet: none 
   digit, far above the range ANAF has assigned, and ANAF confirmed all 12 are absent. EU VAT ids use 999 test
   prefixes. No real invoice or personal data is in the repo.
 - **ANAF services** are free public endpoints. The clients send at most 1 request per second (the documented
-  limit) and cache answers. The official validator is only used on these synthetic invoices.
+  limit), and register answers are cached. This repo only sends its own synthetic invoices to the official validator;
+  `--official` and the MCP tool's `official` flag send whatever invoice you give them.
 - **Scope:** invoices (type 380/384/389/751) without document-level allowances, charges or prepayments; no credit
   notes; no upload to SPV (that needs OAuth with a qualified certificate and is out of scope). The local
-  validator is a documented subset. For production, ANAF's own validator remains the authority.
+  validator is a documented subset, and it reports invoices with allowances, prepayments or a price base quantity as
+  failing even when they are correct. For production, ANAF's own validator remains the authority.
+- **Untrusted input.** Invoice text goes to the model as is, so a document can try to instruct it. The agent has two
+  tools, a register lookup and `submit_invoice`; it cannot read files, send anything or file an invoice, so the worst
+  case is wrong data. The validator checks arithmetic and format, not whether the values match the document: review the
+  result before filing it. There is no adversarial eval yet.
 - Not tax advice.
 
 ## License
