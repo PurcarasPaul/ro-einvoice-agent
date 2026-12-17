@@ -23,13 +23,15 @@ jobs:
           distribution: temurin
           java-version: "21"
           cache: maven
-      # Unit tests + the eval gate: the offline baseline and every recorded Claude run are replayed from
-      # eval/cassettes and must stay above eval/thresholds.json. No API key, no network, no cost.
-      - name: Build, test, replay evals
+      # Unit tests + the eval gate: the offline regex baseline runs on the 25 golden invoices and must stay above
+      # eval/thresholds.json. No Claude run is recorded yet, so this does NOT score the LLM agent; once
+      # eval/cassettes/<model>-<effort>/ exists, it is replayed and gated too. No API key, no cost.
+      - name: Build, test, eval gate
         run: ./mvnw -B verify
-      - name: Replay eval report
+      - name: Eval report (baseline, plus recorded Claude runs if any)
         run: |
           for dir in eval/cassettes/*/; do
+            [ -d "$dir" ] || { echo "No recorded Claude runs: only the regex baseline is scored."; break; }
             run=$(basename "$dir"); [ "$run" = demo ] && continue
             model=${run%-*}; effort=${run##*-}
             java -jar target/ro-einvoice-agent.jar eval --mode replay --model "$model" --effort "$effort" --out "target/eval/$run"

@@ -2,7 +2,8 @@
 
 **A Claude agent and MCP server for Romania's mandatory e-Factura.** It turns a supplier invoice (PDF or text,
 any layout, Romanian or English) into CIUS-RO UBL 2.1 XML that passes validation. It looks the companies up in
-ANAF's public register and fixes its own mistakes when the validator objects. Evals run in CI.
+ANAF's public register and fixes its own mistakes when the validator objects. CI runs the 25-invoice eval on the
+offline regex baseline; the Claude agent itself has not been scored yet.
 
 Java 21 · Spring Boot 4.1 · Spring AI 2.1 (MCP server) · Anthropic Java SDK (agent loop) · PDFBox · JUnit 5
 
@@ -18,7 +19,7 @@ Java 21 · Spring Boot 4.1 · Spring AI 2.1 (MCP server) · Anthropic Java SDK (
 | **LLM API with tool calling** | [`InvoiceAgent`](src/main/java/ro/einvoice/agent/InvoiceAgent.java): a hand-written tool-use loop on the Messages API with strict tool schemas, parallel tool calls, prompt caching, effort control, refusal and `max_tokens` handling, and token and cost accounting per call |
 | **Agent that verifies itself** | Validation errors go back to Claude as `is_error` tool results that name the rule ("BR-CO-10: sum of lines is 3708.00 but the invoice states 3808.00"). The agent re-reads the document and resubmits, at most 2 retries. The loop stops on the first valid submission, without paying for one more model turn |
 | **MCP server** | [`EInvoiceMcpTools`](src/main/java/ro/einvoice/mcp/EInvoiceMcpTools.java): `company_lookup`, `validate_invoice`, `extract_invoice` over stdio, for Claude Desktop, Claude Code or any MCP client |
-| **Evals in CI** | 25 synthetic invoices in 7 layouts, field-level precision and recall, validation pass rate, cost and latency per invoice. Recorded runs are replayed in CI without a key, and a threshold gate fails the build on a regression |
+| **Evals in CI** | 25 synthetic invoices in 7 layouts, field-level precision and recall, validation pass rate, cost and latency per invoice. Today CI scores only the offline regex baseline, with a threshold gate that fails the build on a regression. Claude runs can be recorded and replayed without a key, but **none is recorded yet** |
 | **Domain depth** | 48 EN 16931 / CIUS-RO rules, checked against **ANAF's official validator**, which accepts 21 of 25 golden invoices. The rest are explained [below](#what-anafs-validator-taught-the-local-one) |
 
 ## Architecture
@@ -76,9 +77,10 @@ in EUR with VAT in RON, sellers that are not VAT-registered, and Bucharest secto
 
 The baseline is strong on clean templates and falls apart on scans (46.6% F1) and on mixed rates (67.4%). That
 gap is what the agent is for. Full report: [`eval/reports/baseline/report.md`](eval/reports/baseline/report.md),
-with breakdowns by field group, by invoice kind and by most frequent field error. The Claude rows fill in once a
-run is recorded: [`scripts/record-evals.ps1`](scripts/record-evals.ps1) records both models with a hard budget cap
-(about $3 in total), and from then on CI replays them for free.
+with breakdowns by field group, by invoice kind and by most frequent field error. The Claude rows are empty because
+no run has been recorded, so how well the agent does on this set is not known yet.
+[`scripts/record-evals.ps1`](scripts/record-evals.ps1) records both models with a budget cap (about $3 in total),
+and from then on CI replays them for free.
 
 **How it is scored** ([`FieldScorer`](src/main/java/ro/einvoice/eval/FieldScorer.java)): every invoice is
 flattened to about 50 fields (`lines[3].netAmount`, `seller.address.subdivision`, `vat[S 21].taxAmount`, ...).
@@ -93,7 +95,7 @@ Needs Java 21. Maven comes with the wrapper.
 
 ```bash
 git clone <this repo> && cd ro-einvoice-agent
-./mvnw package                     # builds, runs 57 tests and the replay eval gate (no key needed)
+./mvnw package                     # builds, runs the tests and the baseline eval gate (no key needed)
 
 ./einvoice validate samples/broken-invoice.xml            # local CIUS-RO rules, plain-word errors
 ./einvoice validate samples/broken-invoice.xml --official # + ANAF's official validator (public, 1 request)
@@ -168,8 +170,8 @@ digit is rejected before any network call, so an OCR slip never reaches ANAF.
 model, system prompt, tool schemas and every message so far. If you change one word of the prompt, the schema or
 a validator message, replay misses and the build fails until you re-record and re-score. A stale recording can
 never pass for code it was not recorded with. [`EvalGateTest`](src/test/java/ro/einvoice/eval/EvalGateTest.java)
-holds every recorded run to the F1 and valid-count floors in [`eval/thresholds.json`](eval/thresholds.json). The
-offline baseline guards the deterministic parts: generator, writer, validator and scorer.
+will hold every recorded run to the F1 and valid-count floors in [`eval/thresholds.json`](eval/thresholds.json). The
+offline baseline, which runs today, guards the deterministic parts: writer, validator and scorer.
 
 **Cost per invoice.** Every call's usage is priced at list price ([`Pricing`](src/main/java/ro/einvoice/agent/Pricing.java))
 and summed per invoice: input, output, cache writes and cache reads. Estimated before the first live run: about
@@ -209,7 +211,7 @@ src/main/java/ro/einvoice/
   cli/         Cli (plain Java, fast start)
 eval/golden/   25 cases (input + expected.json), companies.json, manifest.json
 eval/reports/  report.md + report.json per extractor
-eval/cassettes/ recorded Claude runs replayed by CI
+eval/cassettes/ recorded Claude runs, replayed by CI (not in the repo yet: none recorded)
 ```
 
 ## Data, terms and limits
