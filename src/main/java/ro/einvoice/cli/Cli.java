@@ -174,7 +174,8 @@ public final class Cli {
         new EvalReportWriter().write(summary, out);
         System.out.printf("%nF1 %.1f%%  valid %d/%d  $%.4f/invoice  -> %s%n", summary.overall().f1() * 100,
                 summary.valid(), summary.total(), summary.costPerInvoice(), out.resolve("report.md"));
-        return 0;
+        // A missing key, an API outage or a stale recording must not look like a green eval.
+        return summary.total() == 0 || summary.cases().stream().anyMatch(c -> c.status() == ExtractionResult.Status.ERROR) ? 1 : 0;
     }
 
     /** Validates every golden invoice with ANAF's official validator, 2 s apart, and writes a JSON summary. */

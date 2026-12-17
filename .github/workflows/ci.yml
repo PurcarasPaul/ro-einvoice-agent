@@ -65,7 +65,7 @@ jobs:
           ./mvnw -B -q package -DskipTests
           java -jar target/ro-einvoice-agent.jar eval --mode live --model claude-haiku-5-5 --budget-usd 0.50 --out target/eval/live-haiku
       - uses: actions/upload-artifact@v4
-        if: env.SKIP != '1'
+        if: always() && env.SKIP != '1'
         with:
           name: live-eval-report
           path: target/eval/
