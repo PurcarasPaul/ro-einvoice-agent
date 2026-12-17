@@ -137,6 +137,19 @@ class CiusRoValidatorTest {
                 .isEqualTo(CiusRoValidator.RULES.size());
     }
 
+    @Test
+    void aUnitPriceWithMoreThanTwoDecimalsIsNotRounded() {
+        Invoice inv = TestData.expected("case-01");
+        List<InvoiceLine> lines = new ArrayList<>(inv.lines());
+        InvoiceLine l = lines.getFirst();
+        BigDecimal price = l.netAmount().movePointLeft(4);       // e.g. energy at 0.15588 RON, 10000 units
+        lines.set(0, new InvoiceLine(l.description(), new BigDecimal("10000"), l.unitCode(), price, l.netAmount(),
+                l.vatCategory(), l.vatRate()));
+        String xml = writer.write(inv.withLines(lines));
+        assertThat(new UblReader().read(xml).invoice().lines().getFirst().unitPrice()).isEqualByComparingTo(price);
+        assertThat(validator.validateXml(xml).violations()).isEmpty();
+    }
+
     // ---- helpers ----
 
     private void assertBreaks(UnaryOperator<Invoice> mutation, String... ruleIds) {

@@ -116,7 +116,7 @@ public final class UblWriter {
                 }
                 w.cbc(w.cac(ctc, "TaxScheme"), "ID", "VAT");
                 Element price = w.cac(il, "Price");
-                w.amount(price, "PriceAmount", line.unitPrice(), cur);
+                w.unitPrice(price, line.unitPrice(), cur);
             }
 
             var tf = TransformerFactory.newInstance().newTransformer();
@@ -181,10 +181,20 @@ public final class UblWriter {
         }
 
         void amount(Element parent, String name, BigDecimal value, String currency) {
-            if (value == null) {
-                return;
+            if (value != null) {
+                money(parent, name, value.setScale(2, RoundingMode.HALF_UP), currency);
             }
-            Element e = cbc(parent, name, value.setScale(2, RoundingMode.HALF_UP).toPlainString());
+        }
+
+        /** BT-146 may have more than 2 decimals; rounding it would break quantity x price = line amount. */
+        void unitPrice(Element parent, BigDecimal value, String currency) {
+            if (value != null) {
+                money(parent, "PriceAmount", value.scale() < 2 ? value.setScale(2) : value, currency);
+            }
+        }
+
+        private void money(Element parent, String name, BigDecimal value, String currency) {
+            Element e = cbc(parent, name, value.toPlainString());
             if (currency != null) {
                 e.setAttribute("currencyID", currency);
             }
