@@ -23,6 +23,7 @@ import java.nio.file.Files;
 import java.nio.file.Path;
 import java.time.Duration;
 import java.util.LinkedHashMap;
+import java.util.Locale;
 import java.util.Map;
 
 /**
@@ -101,7 +102,10 @@ public class EInvoiceMcpTools {
         Map<String, Object> out = new LinkedHashMap<>();
         try {
             Path p = looksLikePath(source) ? Path.of(source.strip()) : null;
-            DocumentInput doc = p != null && Files.isRegularFile(p) ? DocumentInput.load(p) : DocumentInput.ofText("pasted-text", source);
+            if (p != null && !Files.isRegularFile(p)) {
+                throw new IllegalArgumentException("File not found: " + p);
+            }
+            DocumentInput doc = p != null ? DocumentInput.load(p) : DocumentInput.ofText("pasted-text", source);
             var settings = AgentSettings.defaults().withModel(props.model()).withEffort(props.effort());
             ExtractionResult r = new InvoiceAgent(LiveClaudeGateway.fromEnv(), registry, settings).extract(doc);
             out.put("status", r.status());
@@ -127,7 +131,7 @@ public class EInvoiceMcpTools {
     }
 
     private static boolean looksLikePath(String s) {
-        String t = s.strip();
-        return !t.contains("\n") && t.length() < 400 && (t.endsWith(".pdf") || t.endsWith(".txt") || t.endsWith(".PDF"));
+        String t = s.strip().toLowerCase(Locale.ROOT);
+        return !t.contains("\n") && t.length() < 400 && (t.endsWith(".pdf") || t.endsWith(".txt"));
     }
 }
