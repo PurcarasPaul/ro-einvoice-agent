@@ -99,6 +99,29 @@ class InvoiceAgentTest {
                 .contains("\"model\":\"claude-opus-5-5\"");
     }
 
+    @Test
+    void submissionsSentInParallelDoNotGetPastTheRetryBudgetOrOverwriteAValidOne() {
+        var five = new ScriptedGateway().then(toolCalls(call("submit_invoice", asMap(bad)), call("submit_invoice", asMap(bad)),
+                call("submit_invoice", asMap(bad)), call("submit_invoice", asMap(bad)), call("submit_invoice", asMap(bad))));
+        assertThat(new InvoiceAgent(five, registry, AgentSettings.defaults()).extract(doc).submissions()).isEqualTo(3);
+
+        var validFirst = new ScriptedGateway().then(toolCalls(call("submit_invoice", asMap(good)), call("submit_invoice", asMap(bad))));
+        ExtractionResult r = new InvoiceAgent(validFirst, registry, AgentSettings.defaults()).extract(doc);
+        assertThat(r.status()).isEqualTo(ExtractionResult.Status.VALID);
+        assertThat(r.submissions()).isEqualTo(1);
+    }
+
+    @Test
+    void stopsAtTheTurnCap() {
+        var model = new ScriptedGateway();
+        for (int i = 0; i < 9; i++) {
+            model.then(toolCalls(call("lookup_company", Map.of("cui", good.seller().vatId()))));
+        }
+        ExtractionResult r = new InvoiceAgent(model, registry, AgentSettings.defaults()).extract(doc);
+        assertThat(model.requests).hasSize(8);
+        assertThat(r.status()).isEqualTo(ExtractionResult.Status.NO_SUBMISSION);
+    }
+
     static Map<String, Object> asMap(Invoice inv) {
         return TestData.JSON.readValue(TestData.JSON.writeValueAsString(inv), new TypeReference<Map<String, Object>>() {
         });

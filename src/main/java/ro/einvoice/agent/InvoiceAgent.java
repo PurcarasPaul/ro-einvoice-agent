@@ -124,6 +124,9 @@ public final class InvoiceAgent implements InvoiceExtractor {
 
                 List<ContentBlockParam> results = new ArrayList<>();
                 for (ToolUseBlock call : calls) {
+                    if (run.finished) {
+                        break; // parallel submissions count against the same retry budget
+                    }
                     results.add(ContentBlockParam.ofToolResult(handle(call, run)));
                 }
                 if (run.finished) {
