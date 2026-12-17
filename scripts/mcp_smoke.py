@@ -8,6 +8,7 @@ import json
 import subprocess
 import sys
 
+sys.stdout.reconfigure(encoding="utf-8")  # Windows consoles default to a legacy code page
 jar = sys.argv[1] if len(sys.argv) > 1 else "target/ro-einvoice-agent.jar"
 proc = subprocess.Popen(["java", "-jar", jar, "mcp"], stdin=subprocess.PIPE, stdout=subprocess.PIPE,
                         stderr=subprocess.DEVNULL, text=True, encoding="utf-8")
