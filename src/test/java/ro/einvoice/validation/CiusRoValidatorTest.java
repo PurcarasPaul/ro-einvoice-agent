@@ -150,6 +150,33 @@ class CiusRoValidatorTest {
         assertThat(validator.validateXml(xml).violations()).isEmpty();
     }
 
+    @Test
+    void aSecondBreakdownRowForTheSameRateCannotAddVat() {
+        Invoice inv = TestData.expected("case-01");
+        var first = inv.vatBreakdown().getFirst();
+        BigDecimal base = new BigDecimal("1000.00");
+        BigDecimal extra = ro.einvoice.model.InvoiceMath.vatOf(base, first.rate());
+        var rows = new ArrayList<>(inv.vatBreakdown());
+        rows.add(new ro.einvoice.model.VatSubtotal(first.category(), first.rate(), base, extra, null, null));
+        assertThat(ids(withExtraVat(inv.withVatBreakdown(rows), extra))).containsExactly("BR-S-08");
+    }
+
+    @Test
+    void vatOnARowOutsideTheScopeOfVatIsBrCo17() {
+        Invoice inv = TestData.expected("case-06"); // seller not VAT registered, category O
+        BigDecimal extra = new BigDecimal("50.00");
+        var rows = inv.vatBreakdown().stream().map(r -> new ro.einvoice.model.VatSubtotal(r.category(), r.rate(),
+                r.taxableAmount(), extra, r.exemptionReasonCode(), r.exemptionReason())).toList();
+        assertThat(ids(withExtraVat(inv.withVatBreakdown(rows), extra))).containsExactly("BR-CO-17");
+    }
+
+    /** Raises the totals by {@code vat} so that only the breakdown itself is wrong. */
+    private static Invoice withExtraVat(Invoice inv, BigDecimal vat) {
+        Totals t = inv.totals();
+        return inv.withTotals(new Totals(t.lineExtension(), t.taxExclusive(), t.vatAmount().add(vat),
+                t.taxInclusive().add(vat), t.payable().add(vat), t.vatAmountTaxCurrency()));
+    }
+
     // ---- helpers ----
 
     private void assertBreaks(UnaryOperator<Invoice> mutation, String... ruleIds) {

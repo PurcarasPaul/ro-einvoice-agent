@@ -16,6 +16,7 @@ import ro.einvoice.ubl.UblReader;
 import java.math.BigDecimal;
 import java.util.ArrayList;
 import java.util.EnumSet;
+import java.util.HashSet;
 import java.util.List;
 import java.util.Map;
 import java.util.Objects;
@@ -162,12 +163,13 @@ public final class CiusRoValidator {
                     (inv, c) -> {
                         for (int i = 0; i < inv.vatBreakdown().size(); i++) {
                             VatSubtotal st = inv.vatBreakdown().get(i);
-                            if (st.taxableAmount() == null || st.rate() == null || st.taxAmount() == null) {
+                            if (st.taxableAmount() == null) {
                                 continue;
                             }
-                            BigDecimal expected = InvoiceMath.vatOf(st.taxableAmount(), st.rate());
-                            if (expected.subtract(st.taxAmount()).abs().compareTo(CENT) > 0) {
-                                c.fail("BG-23[" + (i + 1) + "]/BT-117", "VAT at " + st.rate() + "% of " + st.taxableAmount()
+                            BigDecimal rate = st.rate() == null ? BigDecimal.ZERO : st.rate(); // category O has no rate
+                            BigDecimal expected = InvoiceMath.vatOf(st.taxableAmount(), rate);
+                            if (st.taxAmount() == null || expected.subtract(st.taxAmount()).abs().compareTo(CENT) > 0) {
+                                c.fail("BG-23[" + (i + 1) + "]/BT-117", "VAT at " + rate + "% of " + st.taxableAmount()
                                         + " is " + expected + ", got " + st.taxAmount());
                             }
                         }
@@ -200,7 +202,11 @@ public final class CiusRoValidator {
                                         + " (sum of those lines), got " + st.taxableAmount());
                             }
                         }
+                        Set<VatKey> seen = new HashSet<>();
                         for (VatSubtotal st : inv.vatBreakdown()) {
+                            if (st.category() != null && !seen.add(VatKey.of(st.category(), st.rate()))) {
+                                c.fail("BG-23(" + st.category() + " " + st.rate() + "%)", "more than one VAT breakdown row for this category and rate");
+                            }
                             if (st.category() != null && !expected.containsKey(VatKey.of(st.category(), st.rate()))) {
                                 c.fail("BG-23(" + st.category() + " " + st.rate() + "%)", "VAT breakdown row has no invoice lines with that category and rate");
                             }
