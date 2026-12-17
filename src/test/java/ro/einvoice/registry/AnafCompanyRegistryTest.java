@@ -45,4 +45,10 @@ class AnafCompanyRegistryTest {
                 java.time.Clock.systemUTC()).lookup("RO4267118");
         assertThat(r).isInstanceOf(LookupResult.InvalidCui.class);
     }
+
+    @Test
+    void anAnswerWithoutAResultIsUnavailableNotNotFound() {
+        var r = new AnafCompanyRegistry().parse("4267117", "{\"cod\":500,\"message\":\"eroare interna\"}", LocalDate.now());
+        assertThat(r).isInstanceOf(LookupResult.Unavailable.class);
+    }
 }

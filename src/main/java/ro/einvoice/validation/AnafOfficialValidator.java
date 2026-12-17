@@ -27,7 +27,7 @@ public final class AnafOfficialValidator {
     }
 
     private final HttpClient http = HttpClient.newBuilder().connectTimeout(Duration.ofSeconds(10)).build();
-    private final JsonMapper json = JsonMapper.builder().build();
+    private static final JsonMapper JSON = JsonMapper.builder().build();
     private final Duration minInterval;
     private final ReentrantLock lock = new ReentrantLock();
     private long last;
@@ -50,10 +50,7 @@ public final class AnafOfficialValidator {
                     .build();
             HttpResponse<String> resp = http.send(req, HttpResponse.BodyHandlers.ofString());
             last = System.nanoTime();
-            JsonNode root = json.readTree(resp.body());
-            List<String> messages = new ArrayList<>();
-            root.path("Messages").forEach(m -> messages.add(m.path("message").asString()));
-            return new Result("ok".equals(root.path("stare").asString()), messages, null);
+            return parse(resp.statusCode(), resp.body());
         } catch (InterruptedException e) {
             Thread.currentThread().interrupt();
             return new Result(false, List.of(), "interrupted");
@@ -63,6 +60,17 @@ public final class AnafOfficialValidator {
         } finally {
             lock.unlock();
         }
+    }
+
+    /** Reads ANAF's answer; one without a "stare" (an error page, an outage) is an error, not a rejection. */
+    public static Result parse(int status, String body) {
+        JsonNode root = JSON.readTree(body);
+        if (root.path("stare").isMissingNode()) {
+            return new Result(false, List.of(), "ANAF validator gave no verdict (HTTP " + status + ")");
+        }
+        List<String> messages = new ArrayList<>();
+        root.path("Messages").forEach(m -> messages.add(m.path("message").asString()));
+        return new Result("ok".equals(root.path("stare").asString()), messages, null);
     }
 
     /** "[BR-CO-10] Sum of Invoice line net amount..." from ANAF's long message, cut to {@code max} characters. */

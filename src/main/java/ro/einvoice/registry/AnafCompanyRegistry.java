@@ -109,7 +109,10 @@ public final class AnafCompanyRegistry implements CompanyRegistry {
     LookupResult parse(String cui, String body, LocalDate asOf) {
         JsonNode root = json.readTree(body);
         JsonNode found = root.path("found");
-        if (!found.isArray() || found.isEmpty()) {
+        if (!found.isArray()) { // an error body; calling it "not found" would also cache it
+            return new LookupResult.Unavailable("ANAF sent an unexpected answer");
+        }
+        if (found.isEmpty()) {
             return new LookupResult.NotFound(cui);
         }
         JsonNode f = found.get(0);

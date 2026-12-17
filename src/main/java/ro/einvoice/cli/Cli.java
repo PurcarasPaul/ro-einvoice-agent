@@ -101,12 +101,22 @@ public final class Cli {
         ValidationReport report = new CiusRoValidator().validateXml(xml);
         System.out.println((report.valid() ? "VALID" : "INVALID") + " (local, " + report.rulesChecked() + " rules)");
         report.violations().forEach(v -> System.out.println("  " + v));
+        AnafOfficialValidator.Result r = null;
         if (opt.containsKey("official")) {
-            var r = new AnafOfficialValidator(Duration.ofSeconds(2)).validate(xml);
-            System.out.println((r.ok() ? "VALID" : "INVALID") + " (ANAF official validator)" + (r.error() == null ? "" : ": " + r.error()));
+            r = new AnafOfficialValidator(Duration.ofSeconds(2)).validate(xml);
+            System.out.println(verdict(r) + " (ANAF official validator)" + (r.error() == null ? "" : ": " + r.error()));
             r.messages().forEach(m -> System.out.println("  " + AnafOfficialValidator.summary(m, 110)));
         }
-        return report.valid() ? 0 : 1;
+        return validateExitCode(report.valid(), r);
+    }
+
+    static String verdict(AnafOfficialValidator.Result r) {
+        return r.error() != null ? "NOT CHECKED" : r.ok() ? "VALID" : "INVALID";
+    }
+
+    /** 0 only when every validator that was asked accepted the invoice; {@code official} is null when not asked. */
+    static int validateExitCode(boolean localValid, AnafOfficialValidator.Result official) {
+        return localValid && (official == null || official.ok()) ? 0 : 1;
     }
 
     private static int extract(List<String> pos, Map<String, String> opt) throws Exception {
@@ -183,6 +193,7 @@ public final class Cli {
             Map<String, Object> m = new HashMap<>();
             m.put("ok", r.ok());
             m.put("codes", codes);
+            if (r.error() != null) m.put("error", r.error());
             m.put("tags", c.tags());
             results.put(c.id(), m);
         }
