@@ -478,7 +478,7 @@ public final class CiusRoValidator {
         if (p == null || !p.isRomanian() || p.address() == null || !"RO-B".equals(p.address().subdivision())) {
             return;
         }
-        String city = p.address().city() == null ? "" : p.address().city().toUpperCase().replace(" ", "");
+        String city = p.address().city() == null ? "" : p.address().city();
         if (!BUCHAREST_SECTORS.contains(city)) {
             c.fail(bt, "a Bucharest address needs the city written as SECTOR1..SECTOR6, got " + q(p.address().city()));
         }

@@ -177,6 +177,16 @@ class CiusRoValidatorTest {
                 t.taxInclusive().add(vat), t.payable().add(vat), t.vatAmountTaxCurrency()));
     }
 
+    @Test
+    void sectorMustBeWrittenExactlyAsAnafWantsIt() {
+        Invoice inv = TestData.expected("case-03");
+        Party s = inv.seller();
+        Address a = s.address();
+        Party spaced = new Party(s.name(), s.vatId(), s.companyId(),
+                new Address(a.street(), "Sector 3", a.subdivision(), a.postalCode(), a.countryCode()));
+        assertThat(ids(inv.withSeller(spaced))).containsExactly("BR-RO-100");
+    }
+
     // ---- helpers ----
 
     private void assertBreaks(UnaryOperator<Invoice> mutation, String... ruleIds) {
