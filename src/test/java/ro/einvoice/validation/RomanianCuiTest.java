@@ -28,4 +28,9 @@ class RomanianCuiTest {
         assertThat(RomanianCui.checkDigit("910000123")).isEqualTo(3);
         assertThat(RomanianCui.isValid("RO9100001233")).isTrue();
     }
+
+    @Test
+    void allZerosIsNotACuiEvenThoughTheCheckDigitMatches() {
+        assertThat(RomanianCui.isValid("RO0000000000")).isFalse();
+    }
 }

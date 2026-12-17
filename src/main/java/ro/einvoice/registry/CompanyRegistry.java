@@ -14,7 +14,7 @@ public sealed interface CompanyRegistry permits AnafCompanyRegistry, FixtureComp
     static LookupResult.InvalidCui checkInput(String raw) {
         var digits = RomanianCui.normalize(raw);
         if (digits.isEmpty()) {
-            return new LookupResult.InvalidCui(raw, "a CUI is 2-10 digits, optionally prefixed with RO");
+            return new LookupResult.InvalidCui(raw, "a CUI is 2-10 digits with no leading zero, optionally prefixed with RO");
         }
         if (!RomanianCui.isValid(digits.get())) {
             return new LookupResult.InvalidCui(raw, "the check digit is wrong (possible typo or OCR error)");

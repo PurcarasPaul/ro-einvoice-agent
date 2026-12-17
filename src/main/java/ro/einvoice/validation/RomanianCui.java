@@ -13,7 +13,7 @@ public final class RomanianCui {
     private RomanianCui() {
     }
 
-    /** Strips an optional {@code RO} prefix and spaces; returns the digits or empty if it is not 2-10 digits. */
+    /** Strips an optional {@code RO} prefix and spaces; returns the digits or empty if it is not 2-10 digits without a leading zero. */
     public static Optional<String> normalize(String raw) {
         if (raw == null) {
             return Optional.empty();
@@ -22,7 +22,7 @@ public final class RomanianCui {
         if (s.startsWith("RO")) {
             s = s.substring(2);
         }
-        return s.matches("\\d{2,10}") ? Optional.of(s) : Optional.empty();
+        return s.matches("[1-9]\\d{1,9}") ? Optional.of(s) : Optional.empty();
     }
 
     /** True when {@code raw} (with or without the RO prefix) has a valid check digit. */
