@@ -203,12 +203,12 @@ public final class UblReader {
             if (raw == null || raw.isEmpty()) {
                 return null;
             }
-            try {
-                return new BigDecimal(raw);
-            } catch (NumberFormatException e) {
+            // xsd:decimal has no exponent; BigDecimal would accept "1E999999999" and the arithmetic would blow up.
+            if (!raw.matches("[+-]?(\\d+(\\.\\d*)?|\\.\\d+)")) {
                 problems.add("Not a decimal number in " + cbc + ": '" + raw + "'");
                 return null;
             }
+            return new BigDecimal(raw);
         }
 
         LocalDate date(Element parent, String cbc) {

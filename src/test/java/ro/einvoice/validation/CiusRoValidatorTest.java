@@ -209,6 +209,13 @@ class CiusRoValidatorTest {
         assertThat(validator.validateXml(xml).violations()).isEmpty();
     }
 
+    @Test
+    void exponentNotationIsNotAnXmlDecimal() {
+        String xml = writer.write(TestData.expected("case-01"));
+        String bad = xml.replaceFirst("(<cbc:PayableAmount currencyID=\"RON\">[\\d.]+)", "$1E0");
+        assertThat(validator.validateXml(bad).violations()).extracting(Violation::ruleId).contains("XML-02");
+    }
+
     // ---- helpers ----
 
     private void assertBreaks(UnaryOperator<Invoice> mutation, String... ruleIds) {
